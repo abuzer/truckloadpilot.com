@@ -2,17 +2,16 @@ name: Deploy
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+
+concurrency:
+  group: truckloadpilot-production
+  cancel-in-progress: false
 
 jobs:
-
   deploy:
-
     runs-on: ubuntu-latest
-
     steps:
-
       - name: Deploy to server
         uses: appleboy/ssh-action@v1
         with:
@@ -20,49 +19,63 @@ jobs:
           port: ${{ secrets.SSH_PORT }}
           username: ${{ secrets.SSH_USER }}
           password: ${{ secrets.SSH_PASSWORD }}
-
           script: |
-            set -e
+            set -eu
+            cd "${{ secrets.DEPLOY_PATH }}"
 
-            echo "========================================"
-            echo "Deploy started"
-            echo "Path: ${{ secrets.DEPLOY_PATH }}"
-            echo "========================================"
+            # Preserve tracked server edits; ignored .env and uploads stay in place.
+            if ! git diff --quiet || ! git diff --cached --quiet; then
+              git stash push --message "truckloadpilot-before-deploy-${{ github.run_id }}"
+            fi
+            git pull --ff-only origin main
 
-            cd ${{ secrets.DEPLOY_PATH }}
-            echo "[OK] Changed directory"
-
-            echo "→ Pulling latest code..."
-            git pull origin main
-            echo "[OK] git pull complete"
-
-            echo "→ Installing PHP dependencies..."
-            composer install \
-              --no-interaction \
-              --prefer-dist \
-              --optimize-autoloader
-            echo "[OK] composer install complete"
-
-            echo "→ Installing npm dependencies..."
-            npm install
-            echo "[OK] npm install complete"
-
-            echo "→ Building frontend assets..."
+            composer install --no-interaction --prefer-dist --optimize-autoloader
+            npm ci
             npm run build
-            echo "[OK] npm run build complete"
 
-            echo "→ Running migrations..."
+            php artisan optimize:clear
             php artisan migrate --force
-            echo "[OK] migrations complete"
-
-            echo "→ Optimizing application..."
             php artisan optimize
-            echo "[OK] optimize complete"
 
-            echo "→ Restarting queue..."
+            # Restart only the existing, working program. Its configuration owns port 13716.
+            supervisorctl restart truckloadpilot-ssr
+            supervisorctl status truckloadpilot-ssr
+            php artisan inertia:check-ssr
+            bash scripts/check-ssr.sh https://truckloadpilot.com
             php artisan queue:restart
-            echo "[OK] queue restarted"
 
-            echo "========================================"
-            echo "Deploy finished successfully"
-            echo "========================================"
+      - name: Verify SSR after deployment SSH disconnects
+        shell: bash
+        run: |
+          set -euo pipefail
+          for verification_delay in 15 30; do
+            sleep "$verification_delay"
+            for path in / /reefer-dispatch /loads/dallas-tx /blog/minimum-rate-per-mile /contact; do
+              page_file="$(mktemp)"
+              curl --fail --silent --show-error --max-time 20 --retry 2 --retry-delay 3 \
+                "https://truckloadpilot.com$path" -o "$page_file"
+              python3 - "$page_file" <<'PYTHON'
+          import json, sys
+          from html.parser import HTMLParser
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.h1_count = 0
+                  self.in_schema = False
+                  self.schema = ''
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'h1': self.h1_count += 1
+                  if tag == 'script' and dict(attrs).get('type') == 'application/ld+json': self.in_schema = True
+              def handle_endtag(self, tag):
+                  if tag == 'script': self.in_schema = False
+              def handle_data(self, data):
+                  if self.in_schema: self.schema += data
+          page = Page()
+          with open(sys.argv[1]) as content: page.feed(content.read())
+          assert page.h1_count == 1, 'Missing server-rendered H1'
+          assert json.loads(page.schema).get('@graph'), 'Missing JSON-LD graph'
+          PYTHON
+              rm -f "$page_file"
+              echo "Verified public SSR after SSH logout: $path"
+            done
+          done
