@@ -30,7 +30,7 @@ it('server renders H1, body copy and JSON-LD in actual HTML', function ($path, $
     expect($xpath->evaluate('string(//link[@rel="canonical"]/@href)'))->toBe(rtrim(config('app.url'), '/').$path);
     expect($xpath->query('//main//a')->length)->toBeGreaterThanOrEqual(3);
 })->with([
-    ['/', "Empty truck? Tell us where. We'll find the load.", 'We use AI to scan load boards', ['ProfessionalService', 'FAQPage']],
+    ['/', 'Truck dispatch for owner-operators.', 'We use AI to scan load boards', ['ProfessionalService', 'FAQPage']],
     ['/reefer-dispatch', 'Reefer dispatch service for owner-operators', 'Refrigerated load search', ['ProfessionalService', 'BreadcrumbList', 'Service', 'FAQPage']],
     ['/loads/dallas-tx', 'Truck loads from Dallas, TX', 'I-35', ['ProfessionalService', 'BreadcrumbList', 'Service', 'FAQPage']],
     ['/blog/minimum-rate-per-mile', 'How to calculate your minimum rate per mile', 'Fixed costs are what you pay', ['ProfessionalService', 'BreadcrumbList', 'Article', 'HowTo']],

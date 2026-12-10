@@ -1,83 +1,14 @@
-import {Fragment} from 'react';
 import PublicLayout from '../../Layouts/PublicLayout';
-import {SignPanel,Badge,Button,Chip,ComparisonTable,FaqList,StepRoad,ContactCards,Breadcrumbs} from '../../Components/Ui';
+import {Breadcrumbs,Button,FaqList} from '../../Components/Ui';
+import {EquipmentChecklist} from '../../Components/ContentSections';
 import LeadForm from '../../Components/LeadForm';
-import DeferredWidget from '../../Components/DeferredWidget';
 import type {PublicProps,ContentRow} from '../../types';
-export default function Page({content,settings,seo}:PublicProps){const {included,freight,faqs,contacts}=content; const pctLabel=settings.commission_rate+"%";const gross=8000;const grossLabel="$8,000";const feeLabel="$"+Math.round(gross*Number(settings.commission_rate)/100).toLocaleString("en-US");const keepLabel="$"+Math.round(gross*(1-Number(settings.commission_rate)/100)).toLocaleString("en-US");const setGross=()=>{};
-return <PublicLayout seo={seo}><main>
-<section aria-labelledby="h1" style={{"padding":"24px 24px 0"}}>
-  <div style={{"maxWidth":"1240px","margin":"0 auto"}}>
-    <Breadcrumbs aria-label="Breadcrumb" style={{"fontSize":"14px","color":"#5A665F","display":"flex","gap":"8px","flexWrap":"wrap","marginBottom":"20px"}}><a href="/">Home</a><span>/</span><a href="/reefer-dispatch">Dispatch services</a><span>/</span><span aria-current="page">Reefer dispatch</span></Breadcrumbs>
-    <SignPanel style={{"background":"#0B6B3A","color":"#fff","borderRadius":"18px","border":"4px solid #fff","outline":"4px solid #0B6B3A","padding":"clamp(28px,5vw,56px)","display":"grid","gridTemplateColumns":"repeat(auto-fit,minmax(min(100%,420px),1fr))","gap":"40px","alignItems":"center"}}>
-      <div>
-        <Badge style={{"display":"inline-flex","background":"#F2C200","color":"#10201A","fontWeight":"800","fontSize":"13px","padding":"6px 12px","borderRadius":"4px","textTransform":"uppercase","letterSpacing":".06em"}}>Reefer · Temperature-controlled</Badge>
-        <h1 id="h1" style={{"margin":"20px 0 0","fontSize":"clamp(38px,5vw,64px)","lineHeight":"1","fontWeight":"900","letterSpacing":"-.02em","textWrap":"balance"}}>{content.record.h1 || content.record.title}</h1>
-        <p style={{"margin":"20px 0 0","fontSize":"19px","lineHeight":"1.55","color":"#E2EFE7","maxWidth":"540px","textWrap":"pretty"}}>{content.record.answer_sentence} We plan your week so you’re never stuck waiting on a cooler. {pctLabel} per booked load.</p>
-        <div style={{"marginTop":"28px","display":"flex","gap":"12px","flexWrap":"wrap"}}>
-          <Button href={"tel:"+settings.phone_uri} style={{"background":"#F2C200","color":"#10201A","border":"2px solid #10201A","fontWeight":"900","padding":"14px 24px","borderRadius":"999px"}}>Call a reefer dispatcher</Button>
-          <Button href={"sms:"+settings.phone_uri} style={{"border":"2px solid #fff","color":"#fff","fontWeight":"800","padding":"12px 22px","borderRadius":"999px"}}>Text us</Button>
-        </div>
-      </div>
-      <aside aria-label="Quick answer" style={{"background":"#fff","color":"#10201A","borderRadius":"12px","padding":"24px"}}>
-        <div style={{"fontSize":"13px","fontWeight":"800","textTransform":"uppercase","letterSpacing":".08em","color":"#0B6B3A"}}>Quick answer</div>
-        <p style={{"margin":"10px 0 0","fontSize":"17px","lineHeight":"1.55"}}><strong>Reefer dispatch</strong> is a service where a dispatcher finds refrigerated freight for your truck, negotiates the rate, verifies temperature and appointment requirements, and schedules pickups so the product stays in spec.</p>
-        <dl style={{"margin":"18px 0 0","display":"grid","gridTemplateColumns":"1fr 1fr","gap":"1px","background":"#E3E1D8","border":"1px solid #E3E1D8","borderRadius":"8px","overflow":"hidden"}}>
-          <div style={{"background":"#F6F5F0","padding":"12px"}}><dt style={{"fontSize":"12px","color":"#5A665F","fontWeight":"700"}}>Fee</dt><dd style={{"margin":"2px 0 0","fontWeight":"800"}}>{pctLabel} per load</dd></div>
-          <div style={{"background":"#F6F5F0","padding":"12px"}}><dt style={{"fontSize":"12px","color":"#5A665F","fontWeight":"700"}}>Contract</dt><dd style={{"margin":"2px 0 0","fontWeight":"800"}}>None</dd></div>
-          <div style={{"background":"#F6F5F0","padding":"12px"}}><dt style={{"fontSize":"12px","color":"#5A665F","fontWeight":"700"}}>Coverage</dt><dd style={{"margin":"2px 0 0","fontWeight":"800"}}>48 states</dd></div>
-          <div style={{"background":"#F6F5F0","padding":"12px"}}><dt style={{"fontSize":"12px","color":"#5A665F","fontWeight":"700"}}>Support</dt><dd style={{"margin":"2px 0 0","fontWeight":"800"}}>24/7</dd></div>
-        </dl>
-      </aside>
-    </SignPanel>
-  </div>
-</section>
-
-<section aria-labelledby="inc-h2" style={{"padding":"88px 24px"}}>
-  <div style={{"maxWidth":"1240px","margin":"0 auto"}}>
-    <h2 id="inc-h2" style={{"margin":"0 0 32px","fontSize":"clamp(28px,3.4vw,44px)","fontWeight":"900","letterSpacing":"-.02em"}}>What's included in reefer dispatch</h2>
-    <div style={{"display":"grid","gridTemplateColumns":"repeat(auto-fit,minmax(min(100%,280px),1fr))","gap":"16px"}}>
-      {included.map((i: ContentRow, index: number) => <Fragment key={index}>
-        <article style={{"background":"#fff","border":"2px solid #10201A","borderRadius":"12px","padding":"24px"}}>
-          <h3 style={{"margin":"0 0 8px","fontSize":"20px","fontWeight":"800"}}>{i.title}</h3>
-          <p style={{"margin":"0","fontSize":"16px","lineHeight":"1.55","color":"#4A5650","textWrap":"pretty"}}>{i.body}</p>
-        </article>
-      </Fragment>)}
-    </div>
-  </div>
-</section>
-
-<section aria-labelledby="freight-h2" style={{"background":"#10201A","color":"#F6F5F0","padding":"88px 24px"}}>
-  <div style={{"maxWidth":"1240px","margin":"0 auto","display":"grid","gridTemplateColumns":"repeat(auto-fit,minmax(min(100%,420px),1fr))","gap":"48px"}}>
-    <div>
-      <h2 id="freight-h2" style={{"margin":"0","fontSize":"clamp(28px,3.4vw,44px)","fontWeight":"900","letterSpacing":"-.02em","lineHeight":"1.05"}}>Reefer freight we book</h2>
-      <p style={{"margin":"16px 0 0","fontSize":"18px","lineHeight":"1.55","color":"#B9C4BE","maxWidth":"440px"}}>Matched to your trailer, temperature range and certifications.</p>
-    </div>
-    <ul style={{"margin":"0","padding":"0","listStyle":"none","display":"grid","gridTemplateColumns":"repeat(auto-fit,minmax(200px,1fr))","gap":"10px"}}>
-      {freight.map((f: ContentRow, index: number) => <Fragment key={index}>
-        <li style={{"border":"1.5px solid #3A4B44","borderRadius":"10px","padding":"16px"}}><div style={{"fontWeight":"800","fontSize":"17px"}}>{f.name}</div><div style={{"fontFamily":"'Overpass Mono',monospace","fontSize":"13px","color":"#F2C200","marginTop":"4px"}}>{f.temp}</div></li>
-      </Fragment>)}
-    </ul>
-  </div>
-</section>
-
-<section aria-labelledby="faq-h2" style={{"padding":"88px 24px"}}>
-  <div style={{"maxWidth":"1240px","margin":"0 auto"}}>
-    <h2 id="faq-h2" style={{"margin":"0 0 36px","fontSize":"clamp(28px,3.4vw,44px)","fontWeight":"900","letterSpacing":"-.02em"}}>Reefer dispatch FAQ</h2>
-    <div style={{"display":"grid","gridTemplateColumns":"repeat(auto-fit,minmax(min(100%,360px),1fr))","gap":"32px 48px"}}>
-      <FaqList items={faqs}/>
-    </div>
-    <div style={{"marginTop":"56px","display":"flex","gap":"10px","flexWrap":"wrap","alignItems":"center","fontSize":"15px"}}><strong>Other services:</strong><a href="/contact">Dry van dispatch</a><span>·</span><a href="/contact">Flatbed dispatch</a><span>·</span><a href="/contact">Box truck dispatch</a><span>·</span><a href="/contact">Power only dispatch</a></div>
-  </div>
-</section>
-
-<section aria-labelledby="cta-h2" style={{"padding":"0 24px 96px"}}>
-  <div style={{"maxWidth":"1240px","margin":"0 auto","background":"#F2C200","border":"4px solid #10201A","borderRadius":"18px","padding":"clamp(28px,5vw,56px)","display":"flex","flexWrap":"wrap","gap":"28px","alignItems":"center","justifyContent":"space-between"}}>
-    <h2 id="cta-h2" style={{"margin":"0","fontSize":"clamp(28px,3.8vw,48px)","fontWeight":"900","letterSpacing":"-.02em","lineHeight":"1","maxWidth":"620px"}}>Keep your reefer full and running cold.</h2>
-    <div style={{"display":"flex","gap":"12px","flexWrap":"wrap"}}>
-      <Button href={"tel:"+settings.phone_uri} style={{"background":"#10201A","color":"#F6F5F0","fontWeight":"800","padding":"16px 26px","borderRadius":"999px"}}>Call {settings.phone}</Button>
-      <Button href="/contact" style={{"background":"#fff","color":"#10201A","border":"2px solid #10201A","fontWeight":"800","padding":"14px 24px","borderRadius":"999px"}}>Request a callback</Button>
-    </div>
-  </div>
-</section>
-</main></PublicLayout>;}
+export default function Service({content,settings,seo}:PublicProps){const record=content.record;const equipment=record.equipment;return <PublicLayout seo={seo}><main>
+ <section className="page-hero"><div className="container"><Breadcrumbs><a href="/">Home</a><span>/</span><a href="/dispatch-services">Dispatch services</a><span>/</span><span aria-current="page">{equipment}</span></Breadcrumbs><div className="page-hero-grid"><div><span className="eyebrow">{content.badge||'Reefer · Temperature-controlled'}</span><h1>{record.h1}</h1><p className="lead">{record.answer_sentence}</p><p>{content.hero_note||'We plan your week around temperature requirements, appointments and your next reload.'}</p><div className="actions"><Button className="primary" href="#request">Discuss your next load</Button><a href="/pricing">{settings.commission_rate}% per booked load →</a></div></div>{['Reefer','Dry van'].includes(equipment)?<figure className="page-photo"><img src={'/images/trucks/'+(equipment==='Reefer'?'interstate':'highway')+'-1600.webp'} srcSet={'/images/trucks/'+(equipment==='Reefer'?'interstate':'highway')+'-800.webp 800w, /images/trucks/'+(equipment==='Reefer'?'interstate':'highway')+'-1600.webp 1600w'} sizes="(max-width: 760px) 100vw, 45vw" width="1600" height={equipment==='Reefer'?798:1066} alt={equipment==='Reefer'?'A refrigerated tractor-trailer on an interstate highway':'Tractor-trailers traveling on a highway'}/><figcaption>Equipment and availability are checked for each booking.</figcaption></figure>:<aside className="service-summary"><span className="eyebrow">The working arrangement</span><h2>We search. You decide.</h2><p>Bring your truck specifications, empty location and preferred lanes. A dispatcher will discuss the options.</p><dl><div><dt>Commission</dt><dd>{settings.commission_rate}% per booked load</dd></div><div><dt>Load approval</dt><dd>Always yours</dd></div><div><dt>Long-term contract</dt><dd>None</dd></div><div><dt>Support</dt><dd>{settings.hours}</dd></div></dl></aside>}</div></div></section>
+ <section className="section"><div className="container"><div className="section-heading"><span className="eyebrow">What dispatch handles</span><h2>What’s included in {equipment.toLowerCase()} dispatch</h2></div><div className="editorial-grid">{content.included.map((item:ContentRow,i:number)=><article className="editorial-item" key={item.title}><span className="item-number">{String(i+1).padStart(2,'0')}</span><h3>{item.title}</h3><p>{item.body}</p></article>)}</div></div></section>
+ <section className="section section-dark"><div className="container two-column"><div><span className="eyebrow">Freight fit</span><h2>{equipment} freight considerations</h2><p>{content.freight_intro||'Matched to your trailer, temperature range and certifications. Exact instructions are confirmed with the broker.'}</p></div><div className="freight-list">{content.freight.map((f:ContentRow)=><div key={f.name}><strong>{f.name}</strong><span>{f.temp}</span></div>)}</div></div></section>
+ {content.checklist&&<EquipmentChecklist items={content.checklist}/>}
+ <section id="request" className="section"><div className="container two-column"><div><span className="eyebrow">Your next move</span><h2>{content.cta_title||'Keep your reefer full and running cold.'}</h2><p>No contract. No forced dispatch. You approve every load. Tell us what you run and where you’re empty.</p><p><a href={'tel:'+settings.phone_uri}>Call {settings.phone}</a> · <a href={'sms:'+settings.phone_uri}>Text dispatch</a></p><a href="/pricing">See the full fee explanation →</a></div><LeadForm variant="contact"/></div></section>
+ <section className="section section-tint"><div className="container"><div className="section-heading"><span className="eyebrow">Questions, answered</span><h2>{equipment} dispatch FAQ</h2></div><div className="faq-grid"><FaqList items={content.faqs}/></div></div></section>
+ <section className="section"><div className="container"><h2>Other equipment we dispatch</h2><div className="related-links">{content.related.map((item:ContentRow)=><a key={item.path} href={item.path}>{item.title} →</a>)}</div><div className="related-links"><a href="/owner-operator-dispatch">For owner-operators</a><a href="/small-fleet-dispatch">For small fleets</a><a href="/loads">Freight markets</a></div></div></section>
+ </main></PublicLayout>;}
