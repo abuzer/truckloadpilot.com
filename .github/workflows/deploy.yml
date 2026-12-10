@@ -48,9 +48,19 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          paths_file="$(mktemp)"
+          python3 - > "$paths_file" <<'PYTHON'
+          import urllib.request, urllib.parse, xml.etree.ElementTree as ET
+          with urllib.request.urlopen('https://truckloadpilot.com/sitemap.xml', timeout=20) as response:
+              root = ET.fromstring(response.read())
+          paths = list(dict.fromkeys(urllib.parse.urlsplit(node.text).path or '/' for node in root.findall('{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc')))
+          assert paths, 'Sitemap is empty'
+          print('\n'.join(paths))
+          PYTHON
+          trap 'rm -f "$paths_file"' EXIT
           for verification_delay in 15 30; do
             sleep "$verification_delay"
-            for path in / /reefer-dispatch /loads/dallas-tx /blog/minimum-rate-per-mile /contact; do
+            while IFS= read -r path; do
               page_file="$(mktemp)"
               curl --fail --silent --show-error --max-time 20 --retry 2 --retry-delay 3 \
                 "https://truckloadpilot.com$path" -o "$page_file"
@@ -77,5 +87,5 @@ jobs:
           PYTHON
               rm -f "$page_file"
               echo "Verified public SSR after SSH logout: $path"
-            done
+            done < "$paths_file"
           done

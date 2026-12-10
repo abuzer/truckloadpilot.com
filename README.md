@@ -1,6 +1,6 @@
 # TruckLoad Pilot — Phase 1
 
-Laravel 12, Inertia v2, React 19, TypeScript, Tailwind v4 and mandatory Inertia SSR. The `Interstate` visual system is implemented from `docs/DESIGN_GUIDELINES.md` and the HTML references in `design/`. Overpass and Overpass Mono are self-hosted WOFF2 variable fonts; licenses are in `public/fonts/`.
+Laravel 12, Inertia v2, React 19, TypeScript, Tailwind v4 and mandatory Inertia SSR. The visual system follows the navy/white/amber refresh documented in `docs/DESIGN_REFRESH.md`, with original layout references retained in `design/`. Overpass and Overpass Mono are self-hosted WOFF2 variable fonts; licenses are in `public/fonts/`.
 
 ## Local setup
 
@@ -46,6 +46,8 @@ Open http://127.0.0.1:8097, or use the Herd hostname above. `npm run dev` starts
 
 ## Published pages and content
 
+The December 10 SEO expansion adds five equipment services, pricing, three carrier-specific landing pages, four freight markets and three indexes. There are now 21 published URLs. Read [SEO research](docs/SEO_RESEARCH.md) for the intent map, sources and programmatic publishing policy.
+
 - `/` — homepage, hero load request, callback form, comparison, visible FAQs, weekly plan and fee calculator.
 - `/reefer-dispatch` — service template and seeded reefer content.
 - `/loads/dallas-tx` — market template with Dallas highways, freight and lane examples.
@@ -62,7 +64,7 @@ Settings include `phone`, `phone_uri` (E.164), `whatsapp` (digits only), `email`
 App\Models\Setting::where('key', 'commission_rate')->update(['value' => '8']);
 ```
 
-Only reefer, Dallas and one guide are published. Other equipment/market/lane references direct readers to a dispatch enquiry until their unique content is published. No invented market copy is seeded. Lane models, a basic SSR lane route and sitemap support are ready for real records. The weekly plan and worked financial numbers are illustrative, not live load availability or a promise of HOS compliance for an individual driver. Final timing needs the driver's actual log and appointments.
+Published services cover dry van, reefer, flatbed, power only, box truck and hotshot. Published markets cover Dallas, Houston, Atlanta, Chicago and Los Angeles. Pricing and carrier pages cover owner-operators, small fleets and new MC authorities. `/dispatch-services`, `/loads` and `/blog` are browseable indexes. Unpublished references direct readers to a dispatch enquiry until their unique content is published. No invented market copy is seeded. Lane models, a basic SSR lane route and sitemap support are ready for real records. The weekly plan and worked financial numbers are illustrative, not live load availability or a promise of HOS compliance for an individual driver. Final timing needs the driver's actual log and appointments.
 
 `/app` and `/dispatch` are auth-protected stubs. Fortify is installed with its public routes disabled, and users have a `role` field (`driver` by default; future roles: `admin`, `dispatcher`). Dashboards, registration and portal access are Phase 2.
 
@@ -85,7 +87,7 @@ php artisan test
 scripts/check-ssr.sh http://127.0.0.1:8097
 ```
 
-Pest uses a separate in-memory SQLite database. The SSR tests make real requests to the running Node renderer and parse DOM elements from the returned HTML. They assert a single H1, body copy, metadata and schema for all five public pages, plus settings propagation, discovery endpoints, auth stubs, redirects and safe JSON-LD encoding. Lead tests cover storage, notification routing, validation, honeypot and throttling. The curl script independently checks the five HTTP routes. SSR tests intentionally fail when Node is not running. The application returns 503 if rendering is unavailable rather than serving an empty marketing shell.
+Pest uses a separate in-memory SQLite database. The SSR tests make real requests to the running Node renderer and parse DOM elements from the returned HTML. They assert a single H1, body copy, metadata and schema for all published public pages, plus settings propagation, discovery endpoints, auth stubs, redirects and safe JSON-LD encoding. Lead tests cover storage, notification routing, validation, honeypot and throttling. The curl script independently checks every sitemap URL. SSR tests intentionally fail when Node is not running. The application returns 503 if rendering is unavailable rather than serving an empty marketing shell.
 
 WeekPlan and FeeCalculator ship as separate chunks and load near the viewport. Their initial markup is fully rendered on the server. No additional UI library is used. Desktop and 390px mobile layouts have been inspected in the browser. Production Core Web Vitals require measurement on the deployed host; no Lighthouse score is claimed.
 
@@ -143,6 +145,14 @@ For Supervisor, include `INERTIA_SSR_PORT="13716"` alongside `PATH` in its `envi
 
 GitHub Actions serializes deployments, stashes tracked server edits, pulls with `--ff-only`, installs locked npm packages with `npm ci`, builds, migrates and refreshes Laravel caches. It restarts only the existing `truckloadpilot-ssr` Supervisor program. The workflow preserves its working configuration and does not install service managers or stop other SSR apps. Production uses port **13716** in both Laravel's `.env` and Supervisor's `INERTIA_SSR_PORT` environment.
 
-The deployment fails if the Supervisor restart, renderer health check or any public SSR route fails. A separate runner step verifies all five public pages twice after the SSH session closes. Review saved server edits with `git stash list` on the server.
+The deployment fails if the Supervisor restart, renderer health check or any public SSR route fails. A separate runner step verifies all published public pages twice after the SSH session closes. Review saved server edits with `git stash list` on the server.
 
 The favicon uses the green TLP highway-sign mark, provided as SVG, a multi-size ICO and PNGs for browsers and Apple bookmarks. Explicit versioned icon links refresh the previous browser icon cache.
+
+## SEO content releases and photography
+
+Migration `2026_12_10_000003_expand_reviewed_seo_content` publishes the reviewed JSON records in `database/content/seo/` on deployment, so a separate production seed command is not required for this release. `SeoExpansionSeeder` can be rerun; it preserves existing record edits and publication decisions. New service, market and landing records are unpublished by default. Set `is_published` only after editorial review. The importer validates required sections, metadata lengths, unique questions and market source URLs. Sitemap, llms.txt, directories and navigation share the published catalogue; unpublished pages return 404.
+
+The deployment's public SSR checks now discover URLs from the sitemap rather than a fixed list of five. The expanded Pest suite checks all published pages, distinct metadata, matching visible FAQs/schema, draft exclusions, fee calculations and repeatable imports.
+
+See `docs/PHOTO_CREDITS.md` for the licensed real-truck photographs. These illustrate freight operations and are not presented as an owned fleet. No IBN copy, logos, testimonials or images were reused.
