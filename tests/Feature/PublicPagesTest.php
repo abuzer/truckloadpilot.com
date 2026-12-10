@@ -2,6 +2,7 @@
 
 use App\Http\Middleware\CanonicalPath;
 use App\Models\Setting;
+use App\Support\SiteContent;
 use Database\Seeders\DatabaseSeeder;
 use Illuminate\Http\Request;
 
@@ -73,4 +74,45 @@ it('safely encodes JSON-LD content', function () {
     $json = $xpath->evaluate('string(//script[@type="application/ld+json"])');
     expect(json_decode($json, true)['@graph'][0]['email'])->toBe('</script><script>alert(1)</script>');
     expect($json)->not->toContain('</script>');
+});
+
+it('derives missing contact keys from the existing production phone', function () {
+    Setting::whereIn('key', ['phone_uri', 'whatsapp', 'opening_hours'])->delete();
+    Setting::where('key', 'phone')->update(['value' => '(212) 555-0100']);
+    $xpath = publicDocument($this->get('/')->assertOk()->getContent());
+    expect($xpath->evaluate('string(//script[@type="application/ld+json"])'))->toContain('+12125550100', 'Mo-Su 00:00-23:59');
+    expect($xpath->query('//a[@href="tel:+12125550100"]')->length)->toBeGreaterThan(0);
+    expect($xpath->query('//a[@href="https://wa.me/12125550100"]')->length)->toBeGreaterThan(0);
+});
+
+it('renders home and contact before the production settings have been seeded', function () {
+    Setting::query()->delete();
+    foreach (['/', '/contact'] as $path) {
+        $xpath = publicDocument($this->get($path)->assertOk()->getContent());
+        expect($xpath->query('//h1')->length)->toBe(1);
+        expect($xpath->evaluate('string(//main)'))->not->toContain('{{phone}}', '{{commission_rate}}');
+    }
+    $this->get('/llms.txt')->assertOk()->assertSee('8% per booked load');
+});
+
+it('repairs missing setting rows without overwriting production configuration', function () {
+    Setting::where('key', 'phone_uri')->delete();
+    Setting::where('key', 'phone')->update(['value' => '(212) 555-0100']);
+    Setting::where('key', 'commission_rate')->update(['value' => '9']);
+    $repair = require database_path('migrations/2026_12_10_000002_backfill_public_settings.php');
+    $repair->up();
+    $repair->up();
+    expect(Setting::where('key', 'phone_uri')->value('value'))->toBe('+12125550100');
+    expect(Setting::where('key', 'commission_rate')->value('value'))->toBe('9');
+    expect(Setting::where('key', 'phone_uri')->count())->toBe(1);
+});
+
+it('handles blank contact settings with a pre-deployment config cache', function () {
+    config(['site.defaults' => null]);
+    Setting::where('key', 'phone')->update(['value' => '(212) 555-0100']);
+    Setting::whereIn('key', ['phone_uri', 'whatsapp', 'opening_hours'])->update(['value' => '']);
+    $values = SiteContent::settings();
+    expect($values['phone_uri'])->toBe('+12125550100');
+    expect($values['whatsapp'])->toBe('12125550100');
+    expect($values['opening_hours'])->toBe('Mo-Su 00:00-23:59');
 });

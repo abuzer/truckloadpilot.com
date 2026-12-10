@@ -12,7 +12,26 @@ class SiteContent
 {
     public static function settings(): array
     {
-        return Setting::whereNotIn('key', ['home_content', 'contact_content'])->pluck('value', 'key')->all();
+        return self::normalizeSettings(Setting::whereNotIn('key', ['home_content', 'contact_content'])->pluck('value', 'key')->all());
+    }
+
+    public static function normalizeSettings(array $settings): array
+    {
+        // Older databases may have only the display phone, or may not have been seeded yet.
+        $defaults = config('site.defaults');
+        if (! is_array($defaults)) {
+            // Also support the brief deployment window before the config cache is rebuilt.
+            $defaults = (require config_path('site.php'))['defaults'];
+        }
+        $values = array_replace($defaults, array_filter($settings, fn ($value) => $value !== null && trim((string) $value) !== ''));
+        $digits = preg_replace('/\D/', '', (string) $values['phone']);
+        if (strlen($digits) === 10) {
+            $digits = '1'.$digits;
+        }
+        $values['phone_uri'] = $values['phone_uri'] ?: ($digits !== '' ? '+'.$digits : '');
+        $values['whatsapp'] = $values['whatsapp'] ?: preg_replace('/\D/', '', $values['phone_uri']);
+
+        return $values;
     }
 
     public static function resolve(mixed $value, array $settings): mixed
@@ -60,6 +79,11 @@ class SiteContent
 
     public static function settingContent(string $key): array
     {
-        return json_decode(Setting::where('key', $key.'_content')->value('value') ?? '{}', true);
+        $stored = Setting::where('key', $key.'_content')->value('value');
+        if ($stored !== null && trim($stored) !== '') {
+            return json_decode($stored, true, 512, JSON_THROW_ON_ERROR);
+        }
+
+        return json_decode(file_get_contents(database_path('content/'.$key.'.json')), true, 512, JSON_THROW_ON_ERROR);
     }
 }

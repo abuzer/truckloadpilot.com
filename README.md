@@ -113,3 +113,17 @@ stdout_logfile=/var/log/truckloadpilot-ssr.log
 ```
 
 Before launch: replace placeholder contact details, configure SMTP and analytics, publish any additional service/market/lane/guide content desired, add approved company/privacy content, and measure production CWV. No Phase 2 dashboards have been built.
+
+## Updating an installation with missing settings
+
+A data repair migration fills missing setting keys without overwriting configured values. Runtime settings also fall back to `config/site.php`; a missing `phone_uri` or WhatsApp number is derived from the configured display phone. Home and contact content can render from the bundled seed content before their database rows exist.
+
+After deploying the updated code, run:
+
+```sh
+php artisan optimize:clear
+php artisan migrate --force
+php artisan config:cache
+```
+
+If service, market and post content was never seeded, also run `php artisan db:seed --force`. The seeder preserves existing records and configured settings.

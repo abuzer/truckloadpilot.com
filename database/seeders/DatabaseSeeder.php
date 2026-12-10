@@ -6,13 +6,14 @@ use App\Models\Market;
 use App\Models\Post;
 use App\Models\Service;
 use App\Models\Setting;
+use App\Support\SiteContent;
 use Illuminate\Database\Seeder;
 
 class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        foreach (['phone' => env('DISPATCH_PHONE', '(000) 000-0000'), 'phone_uri' => env('DISPATCH_PHONE_URI', '+10000000000'), 'whatsapp' => env('DISPATCH_WHATSAPP', '10000000000'), 'email' => env('DISPATCH_EMAIL', 'dispatch@truckloadpilot.com'), 'commission_rate' => '8', 'hours' => '24 hours, 7 days a week', 'opening_hours' => 'Mo-Su 00:00-23:59', 'office_hours' => 'Mon–Fri, 8am–6pm CT', 'google_verification' => '', 'bing_verification' => ''] as $k => $v) {
+        foreach (SiteContent::settings() as $k => $v) {
             Setting::firstOrCreate(['key' => $k], ['value' => $v]);
         }
         $content = fn ($key) => json_decode(file_get_contents(database_path("content/$key.json")), true);
