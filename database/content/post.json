@@ -1,0 +1,28 @@
+{
+  "example": [
+    {
+      "k": "Fixed costs / month",
+      "v": "$4,500"
+    },
+    {
+      "k": "Variable costs / month",
+      "v": "$9,000"
+    },
+    {
+      "k": "Total miles (incl. deadhead)",
+      "v": "10,000"
+    },
+    {
+      "k": "Cost per mile",
+      "v": "$1.35"
+    },
+    {
+      "k": "+ Profit target",
+      "v": "$0.50"
+    },
+    {
+      "k": "Minimum rate per mile",
+      "v": "$1.85"
+    }
+  ]
+}

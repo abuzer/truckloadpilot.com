@@ -1,0 +1,102 @@
+{
+  "lanes": [
+    {
+      "to": "Houston, TX",
+      "mi": "240 mi",
+      "via": "I-45",
+      "href": "/lanes/dallas-tx-to-houston-tx"
+    },
+    {
+      "to": "Atlanta, GA",
+      "mi": "780 mi",
+      "via": "I-20",
+      "href": "/lanes/dallas-tx-to-atlanta-ga"
+    },
+    {
+      "to": "Memphis, TN",
+      "mi": "450 mi",
+      "via": "I-30/I-40",
+      "href": "/lanes/dallas-tx-to-memphis-tn"
+    },
+    {
+      "to": "Phoenix, AZ",
+      "mi": "1,060 mi",
+      "via": "I-20/I-10",
+      "href": "/lanes/dallas-tx-to-phoenix-az"
+    },
+    {
+      "to": "Chicago, IL",
+      "mi": "925 mi",
+      "via": "I-44/I-55",
+      "href": "/lanes/dallas-tx-to-chicago-il"
+    },
+    {
+      "to": "Denver, CO",
+      "mi": "790 mi",
+      "via": "US-287",
+      "href": "/lanes/dallas-tx-to-denver-co"
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Dry van",
+      "href": "/dry-van-dispatch"
+    },
+    {
+      "name": "Reefer",
+      "href": "/reefer-dispatch"
+    },
+    {
+      "name": "Flatbed",
+      "href": "/flatbed-dispatch"
+    },
+    {
+      "name": "Power only",
+      "href": "/power-only-dispatch"
+    },
+    {
+      "name": "Box truck",
+      "href": "/box-truck-dispatch"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Dallas a good place to find truck loads?",
+      "a": "Yes. Dallas–Fort Worth is a major distribution hub with heavy outbound volume, so carriers can usually reload quickly."
+    },
+    {
+      "q": "What freight moves out of DFW?",
+      "a": "Retail and e-commerce distribution, consumer goods, food and beverage, building materials and manufactured parts."
+    },
+    {
+      "q": "How do I avoid deadhead into Dallas?",
+      "a": "We plan your inbound load to deliver near the DFW areas where your next pickup is, so the reload is a short move."
+    },
+    {
+      "q": "Do you dispatch new MC authorities in Texas?",
+      "a": "Yes. We help new Texas carriers get set up with brokers that work with new authority."
+    }
+  ],
+  "nearby": [
+    {
+      "name": "Fort Worth, TX",
+      "href": "/loads/fort-worth-tx"
+    },
+    {
+      "name": "Houston, TX",
+      "href": "/loads/houston-tx"
+    },
+    {
+      "name": "San Antonio, TX",
+      "href": "/loads/san-antonio-tx"
+    },
+    {
+      "name": "Oklahoma City, OK",
+      "href": "/loads/oklahoma-city-ok"
+    },
+    {
+      "name": "Shreveport, LA",
+      "href": "/loads/shreveport-la"
+    }
+  ]
+}

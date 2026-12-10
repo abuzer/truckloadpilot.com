@@ -1,0 +1,76 @@
+{
+  "sent": false,
+  "notSent": true,
+  "prefs": [
+    {
+      "name": "Call",
+      "on": true,
+      "bg": "#10201A",
+      "fg": "#fff"
+    },
+    {
+      "name": "Text",
+      "on": false,
+      "bg": "#fff",
+      "fg": "#10201A"
+    },
+    {
+      "name": "WhatsApp",
+      "on": false,
+      "bg": "#fff",
+      "fg": "#10201A"
+    }
+  ],
+  "contacts": [
+    {
+      "kind": "Call",
+      "label": "{{phone}}",
+      "detail": "Fastest · answered 24/7",
+      "href": "tel:{{phone_uri}}",
+      "bg": "#F2C200",
+      "fg": "#10201A"
+    },
+    {
+      "kind": "Text",
+      "label": "Send a text",
+      "detail": "Your city + trailer type",
+      "href": "sms:{{phone_uri}}",
+      "bg": "#0B6B3A",
+      "fg": "#fff"
+    },
+    {
+      "kind": "WhatsApp",
+      "label": "Message us",
+      "detail": "Chat with a dispatcher",
+      "href": "https://wa.me/{{whatsapp}}",
+      "bg": "#fff",
+      "fg": "#10201A"
+    },
+    {
+      "kind": "Email",
+      "label": "{{email}}",
+      "detail": "Documents & billing",
+      "href": "mailto:{{email}}",
+      "bg": "#fff",
+      "fg": "#10201A"
+    }
+  ],
+  "docs": [
+    {
+      "n": "01",
+      "t": "MC authority letter"
+    },
+    {
+      "n": "02",
+      "t": "W-9 form"
+    },
+    {
+      "n": "03",
+      "t": "Certificate of insurance"
+    },
+    {
+      "n": "04",
+      "t": "Signed dispatch agreement (we send it)"
+    }
+  ]
+}

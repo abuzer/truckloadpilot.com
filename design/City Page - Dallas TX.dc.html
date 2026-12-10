@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Truck Loads from Dallas, TX — Dispatch for Owner-Operators | TruckLoad Pilot</title>
+<meta name="description" content="Find truck loads out of Dallas–Fort Worth. TruckLoad Pilot dispatches dry van, reefer and flatbed owner-operators from DFW to markets across the U.S. Call or text 24/7.">
+<link rel="canonical" href="https://truckloadpilot.com/loads/dallas-tx">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800;900&amp;family=Overpass+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F5F0;color:#10201A;font-family:'Overpass',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B6B3A;text-decoration:none}
+a:hover{color:#084D2A;text-decoration:underline}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Truck dispatch in Dallas, TX","provider":{"@type":"Organization","name":"TruckLoad Pilot"},"areaServed":{"@type":"City","name":"Dallas","containedInPlace":{"@type":"State","name":"Texas"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://truckloadpilot.com/"},{"@type":"ListItem","position":2,"name":"Markets","item":"https://truckloadpilot.com/loads"},{"@type":"ListItem","position":3,"name":"Dallas, TX","item":"https://truckloadpilot.com/loads/dallas-tx"}]}]}</script>
+</helmet>
+
+<dc-import name="SiteHeader" hint-size="100%,110px"></dc-import>
+
+<main>
+<section aria-labelledby="h1" style="padding:24px 24px 0">
+  <div style="max-width:1240px;margin:0 auto">
+    <nav aria-label="Breadcrumb" style="font-size:14px;color:#5A665F;display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px"><a href="/">Home</a><span>/</span><a href="/loads">Markets</a><span>/</span><span aria-current="page">Dallas, TX</span></nav>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px;align-items:end;border-bottom:2px solid #10201A;padding-bottom:40px">
+      <div>
+        <div style="display:inline-flex;align-items:center;gap:10px;background:#0B6B3A;color:#fff;border:2px solid #fff;outline:2px solid #0B6B3A;border-radius:6px;padding:6px 12px;font-weight:800;font-size:14px">I-35 · I-20 · I-30 · I-45</div>
+        <h1 id="h1" style="margin:20px 0 0;font-size:clamp(40px,5.4vw,72px);line-height:.98;font-weight:900;letter-spacing:-.02em;text-wrap:balance">Truck loads from Dallas, TX</h1>
+      </div>
+      <p style="margin:0;font-size:19px;line-height:1.55;color:#4A5650;text-wrap:pretty"><strong style="color:#10201A">TruckLoad Pilot dispatches owner-operators out of Dallas–Fort Worth</strong>, one of the largest freight hubs in the U.S. Tell us you're empty in DFW and a dispatcher will send load options — usually within the hour.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="lanes-h2" style="padding:72px 24px">
+  <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px">
+    <div>
+      <h2 id="lanes-h2" style="margin:0 0 8px;font-size:clamp(28px,3.4vw,44px);font-weight:900;letter-spacing:-.02em">Common outbound lanes from Dallas</h2>
+      <p style="margin:0 0 24px;font-size:16px;color:#5A665F">Lanes our carriers run most out of DFW.</p>
+      <ul style="margin:0;padding:0;list-style:none;border-top:1px solid #C8C6BB">
+        <sc-for list="{{ lanes }}" as="l" hint-placeholder-count="6">
+          <li style="border-bottom:1px solid #C8C6BB"><a href="{{ l.href }}" style="display:grid;grid-template-columns:1fr auto;gap:12px;padding:16px 4px;color:#10201A" style-hover="color:#0B6B3A;text-decoration:none"><span style="font-weight:800;font-size:18px">Dallas → {{ l.to }}</span><span style="font-family:'Overpass Mono',monospace;font-size:14px;color:#5A665F">{{ l.mi }} · {{ l.via }}</span></a></li>
+        </sc-for>
+      </ul>
+    </div>
+    <div style="display:grid;gap:16px;align-content:start">
+      <div style="background:#fff;border:2px solid #10201A;border-radius:12px;padding:24px">
+        <h2 style="margin:0 0 12px;font-size:22px;font-weight:800">Equipment we dispatch in DFW</h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <sc-for list="{{ equipment }}" as="e" hint-placeholder-count="5">
+            <a href="{{ e.href }}" style="border:1.5px solid #10201A;border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;color:#10201A" style-hover="background:#10201A;color:#fff;text-decoration:none">{{ e.name }}</a>
+          </sc-for>
+        </div>
+      </div>
+      <div style="background:#0B6B3A;color:#fff;border-radius:12px;padding:24px;display:grid;gap:12px">
+        <h2 style="margin:0;font-size:22px;font-weight:800">Empty in Dallas right now?</h2>
+        <p style="margin:0;font-size:16px;line-height:1.5;color:#E2EFE7">Text your exact location and trailer type. We'll reply with options.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a href="sms:+10000000000" style="background:#F2C200;color:#10201A;font-weight:900;padding:12px 20px;border-radius:999px" style-hover="background:#FFD633;color:#10201A;text-decoration:none">Text us</a>
+          <a href="tel:+10000000000" style="border:2px solid #fff;color:#fff;font-weight:800;padding:10px 18px;border-radius:999px" style-hover="background:#fff;color:#0B6B3A;text-decoration:none">Call</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="local-h2" style="background:#EDEBE3;padding:72px 24px">
+  <div style="max-width:1240px;margin:0 auto">
+    <h2 id="local-h2" style="margin:0 0 32px;font-size:clamp(28px,3.4vw,44px);font-weight:900;letter-spacing:-.02em">Dispatching out of Dallas: what to know</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px 48px">
+      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="4">
+        <article><h3 style="margin:0 0 8px;font-size:19px;font-weight:800">{{ f.q }}</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#3C4842;text-wrap:pretty">{{ f.a }}</p></article>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="near-h2" style="padding:72px 24px 96px">
+  <div style="max-width:1240px;margin:0 auto">
+    <h2 id="near-h2" style="margin:0 0 20px;font-size:24px;font-weight:800">Nearby markets</h2>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <sc-for list="{{ nearby }}" as="n" hint-placeholder-count="5">
+        <a href="{{ n.href }}" style="background:#fff;border:1.5px solid #DAD8CE;border-radius:8px;padding:12px 16px;font-weight:700;color:#10201A" style-hover="border-color:#0B6B3A;color:#0B6B3A;text-decoration:none">Loads from {{ n.name }} →</a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+</main>
+
+<dc-import name="SiteFooter" hint-size="100%,260px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    const slug = s => '/lanes/dallas-tx-to-' + s.toLowerCase().replace(', ', '-').replace(/ /g, '-');
+    return {
+      lanes: [['Houston, TX', '240 mi', 'I-45'], ['Atlanta, GA', '780 mi', 'I-20'], ['Memphis, TN', '450 mi', 'I-30/I-40'], ['Phoenix, AZ', '1,060 mi', 'I-20/I-10'], ['Chicago, IL', '925 mi', 'I-44/I-55'], ['Denver, CO', '790 mi', 'US-287']].map(([to, mi, via]) => ({ to, mi, via, href: slug(to) })),
+      equipment: [['Dry van', '/dry-van-dispatch'], ['Reefer', '/reefer-dispatch'], ['Flatbed', '/flatbed-dispatch'], ['Power only', '/power-only-dispatch'], ['Box truck', '/box-truck-dispatch']].map(([name, href]) => ({ name, href })),
+      faqs: [
+        { q: 'Is Dallas a good place to find truck loads?', a: 'Yes. Dallas–Fort Worth is a major distribution hub with heavy outbound volume, so carriers can usually reload quickly.' },
+        { q: 'What freight moves out of DFW?', a: 'Retail and e-commerce distribution, consumer goods, food and beverage, building materials and manufactured parts.' },
+        { q: 'How do I avoid deadhead into Dallas?', a: 'We plan your inbound load to deliver near the DFW areas where your next pickup is, so the reload is a short move.' },
+        { q: 'Do you dispatch new MC authorities in Texas?', a: 'Yes. We help new Texas carriers get set up with brokers that work with new authority.' }
+      ],
+      nearby: [['Fort Worth, TX', 'fort-worth-tx'], ['Houston, TX', 'houston-tx'], ['San Antonio, TX', 'san-antonio-tx'], ['Oklahoma City, OK', 'oklahoma-city-ok'], ['Shreveport, LA', 'shreveport-la']].map(([name, s]) => ({ name, href: '/loads/' + s }))
+    };
+  }
+}
+</script>
+</body>
+</html>

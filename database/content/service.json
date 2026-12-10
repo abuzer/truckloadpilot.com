@@ -1,0 +1,73 @@
+{
+  "pctLabel": "{{commission_rate}}%",
+  "included": [
+    {
+      "title": "Refrigerated load search",
+      "body": "AI scans reefer postings and broker networks 24/7 and ranks loads by rate, deadhead and appointment timing."
+    },
+    {
+      "title": "Temp & appointment checks",
+      "body": "We confirm set point, continuous vs. cycle, pulp temps and appointment windows before you accept."
+    },
+    {
+      "title": "Rate negotiation",
+      "body": "Your dispatcher negotiates every load, including detention and lumper terms up front."
+    },
+    {
+      "title": "Produce season planning",
+      "body": "We position your truck ahead of seasonal produce markets so you load out on strong rates."
+    },
+    {
+      "title": "Broker setup & paperwork",
+      "body": "Carrier packets, insurance certificates, rate confirmations and BOLs handled for you."
+    },
+    {
+      "title": "Claims & issue support",
+      "body": "If a load is rejected or delayed, we work with the broker while you keep driving."
+    }
+  ],
+  "freight": [
+    {
+      "name": "Fresh produce",
+      "temp": "33–55°F"
+    },
+    {
+      "name": "Frozen food",
+      "temp": "−10–0°F"
+    },
+    {
+      "name": "Meat & poultry",
+      "temp": "28–34°F"
+    },
+    {
+      "name": "Dairy",
+      "temp": "33–40°F"
+    },
+    {
+      "name": "Beverages",
+      "temp": "Protect from freeze"
+    },
+    {
+      "name": "Pharmaceuticals",
+      "temp": "Per shipper spec"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does a reefer dispatcher do?",
+      "a": "A reefer dispatcher finds refrigerated loads, negotiates rates with brokers, confirms temperature and appointment requirements, and schedules pickups so product stays in spec."
+    },
+    {
+      "q": "How much does reefer dispatch cost?",
+      "a": "TruckLoad Pilot charges a flat {{commission_rate}}% of the gross rate per booked load. No setup fees or contracts."
+    },
+    {
+      "q": "Do you dispatch produce loads?",
+      "a": "Yes — produce, frozen, meat, dairy and pharmaceutical freight, depending on your equipment and certifications."
+    },
+    {
+      "q": "Can I run reefer loads as dry van?",
+      "a": "Yes. A reefer trailer can haul dry freight with the unit off, which gives you more reload options in slow markets."
+    }
+  ]
+}

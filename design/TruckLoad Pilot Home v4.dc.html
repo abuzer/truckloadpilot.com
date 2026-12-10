@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>AI Truck Dispatch Service for Owner-Operators | TruckLoad Pilot</title>
+<meta name="description" content="TruckLoad Pilot is a truck dispatch service for owner-operators and small fleets. Tell us where you're empty — our dispatchers, assisted by AI, find, negotiate and book loads for a flat commission. Call or text 24/7.">
+<link rel="canonical" href="https://truckloadpilot.com/">
+<meta property="og:title" content="TruckLoad Pilot — AI-assisted truck dispatch">
+<meta property="og:description" content="Empty? Text us your city. We'll send load options in minutes.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800;900&amp;family=Overpass+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F5F0;color:#10201A;font-family:'Overpass',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B6B3A;text-decoration:none}
+a:hover{color:#084D2A;text-decoration:underline}
+input[type=range]{accent-color:#F2C200}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://truckloadpilot.com/#biz","name":"TruckLoad Pilot","url":"https://truckloadpilot.com/","telephone":"+1-000-000-0000","email":"dispatch@truckloadpilot.com","description":"AI-assisted truck dispatch and load management for U.S. owner-operators and small fleets.","areaServed":"US","openingHours":"Mo-Su 00:00-23:59","contactPoint":{"@type":"ContactPoint","telephone":"+1-000-000-0000","contactType":"dispatch","availableLanguage":["English"],"hoursAvailable":"Mo-Su 00:00-23:59"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an AI truck dispatcher?","acceptedAnswer":{"@type":"Answer","text":"An AI truck dispatcher uses software to search load boards, rank loads by profitability and plan schedules. At TruckLoad Pilot a human dispatcher always negotiates and books the final load."}},{"@type":"Question","name":"How much does a truck dispatcher cost?","acceptedAnswer":{"@type":"Answer","text":"Most truck dispatchers charge 5–10% of the gross load rate. TruckLoad Pilot charges a flat percentage per booked load with no setup fees or contracts."}},{"@type":"Question","name":"Can I choose which loads I take?","acceptedAnswer":{"@type":"Answer","text":"Yes. You approve every load before it is booked. There is no forced dispatch."}}]},{"@type":"DefinedTermSet","name":"Truck dispatch glossary","hasDefinedTerm":[{"@type":"DefinedTerm","name":"Deadhead","description":"Miles a truck drives empty between a delivery and the next pickup."},{"@type":"DefinedTerm","name":"Rate per mile","description":"The load rate divided by loaded miles."}]}]}</script>
+</helmet>
+
+<div style="min-height:100vh;padding-bottom:72px">
+<div style="background:#10201A;color:#F6F5F0;font-size:14px">
+  <div style="max-width:1240px;margin:0 auto;padding:8px 24px;display:flex;gap:20px;justify-content:flex-end;flex-wrap:wrap;align-items:center">
+    <span style="margin-right:auto;color:#B9C4BE">Dispatchers available 24/7</span>
+    <a href="tel:+10000000000" style="color:#F2C200;font-weight:700">Call (000) 000-0000</a>
+    <a href="sms:+10000000000" style="color:#F6F5F0;font-weight:600">Text us</a>
+    <a href="https://wa.me/10000000000" style="color:#F6F5F0;font-weight:600">WhatsApp</a>
+  </div>
+</div>
+<header style="background:#F6F5F0;border-bottom:1px solid #DAD8CE;position:sticky;top:0;z-index:20">
+  <nav aria-label="Main" style="max-width:1240px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap">
+    <a href="/" style="display:flex;align-items:center;gap:10px;margin-right:auto;color:#10201A;text-decoration:none">
+      <span style="background:#0B6B3A;color:#fff;border:2px solid #fff;outline:2px solid #0B6B3A;border-radius:6px;padding:3px 8px;font-weight:900;font-size:14px">TLP</span>
+      <span style="font-weight:800;font-size:19px">TruckLoad Pilot</span>
+    </a>
+    <div style="display:flex;gap:22px;font-size:15px;font-weight:600;flex-wrap:wrap">
+      <a href="#compare" style="color:#10201A">Why us</a>
+      <a href="#how" style="color:#10201A">How it works</a>
+      <a href="#pricing" style="color:#10201A">Pricing</a>
+      <a href="#answers" style="color:#10201A">FAQ</a>
+      <a href="#contact" style="color:#10201A">Contact</a>
+    </div>
+    <a href="#top-form" style="background:#F2C200;color:#10201A;border:2px solid #10201A;font-weight:800;font-size:14px;padding:9px 18px;border-radius:999px" style-hover="background:#FFD633;color:#10201A;text-decoration:none">Get loads</a>
+  </nav>
+</header>
+
+<main>
+<section aria-labelledby="h1" style="padding:40px 24px 0">
+  <div style="max-width:1240px;margin:0 auto;background:#0B6B3A;color:#fff;border-radius:18px;border:4px solid #fff;outline:4px solid #0B6B3A;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px;align-items:center">
+    <div>
+      <div style="display:inline-flex;background:#F2C200;color:#10201A;font-weight:800;font-size:13px;padding:6px 12px;border-radius:4px;text-transform:uppercase;letter-spacing:.06em">Truck dispatch service · AI-assisted</div>
+      <h1 id="h1" style="margin:22px 0 0;font-size:clamp(40px,5.6vw,76px);line-height:.98;font-weight:900;letter-spacing:-.02em;text-wrap:balance">Empty truck? Tell us where. We'll find the load.</h1>
+      <p style="margin:22px 0 0;font-size:19px;line-height:1.55;max-width:520px;color:#E2EFE7;text-wrap:pretty">TruckLoad Pilot is a truck dispatch service for owner-operators and small fleets. Our dispatchers use AI to search the market faster, then negotiate, book and schedule your loads — for {{ pctLabel }} per load. No contracts.</p>
+      <ul style="margin:28px 0 0;padding:0;list-style:none;display:flex;gap:22px;flex-wrap:wrap;font-size:15px;font-weight:600">
+        <li style="display:flex;gap:8px"><span style="color:#F2C200">✓</span>You approve every load</li>
+        <li style="display:flex;gap:8px"><span style="color:#F2C200">✓</span>All 48 states</li>
+        <li style="display:flex;gap:8px"><span style="color:#F2C200">✓</span>Real people, 24/7</li>
+      </ul>
+    </div>
+
+    <div id="top-form" style="background:#fff;color:#10201A;border-radius:12px;padding:24px;box-shadow:0 20px 40px rgba(0,0,0,.25)">
+      <sc-if value="{{ heroSent }}" hint-placeholder-val="{{ false }}">
+        <div style="display:grid;gap:10px;padding:8px 0">
+          <div style="font-size:26px;font-weight:900">Got it — you're in the queue.</div>
+          <p style="margin:0;font-size:16px;line-height:1.55;color:#4A5650">A dispatcher will text you load options out of {{ cityLabel }} shortly. Need it faster?</p>
+          <a href="tel:+10000000000" style="margin-top:6px;text-align:center;background:#10201A;color:#fff;font-weight:800;padding:14px;border-radius:8px" style-hover="background:#0B6B3A;color:#fff;text-decoration:none">Call (000) 000-0000</a>
+        </div>
+      </sc-if>
+      <sc-if value="{{ heroOpen }}" hint-placeholder-val="{{ true }}">
+        <form onSubmit="{{ heroSubmit }}" style="display:grid;gap:14px">
+          <div style="font-size:22px;font-weight:900;line-height:1.15">Get load options sent to your phone</div>
+          <label style="display:grid;gap:6px;font-weight:700;font-size:14px">Where are you empty?
+            <input value="{{ city }}" onChange="{{ setCity }}" required="" placeholder="City, state" style="border:2px solid #10201A;border-radius:8px;padding:13px;font:inherit;font-size:16px;font-weight:400">
+          </label>
+          <div style="display:grid;gap:6px">
+            <span style="font-weight:700;font-size:14px">Trailer</span>
+            <div role="radiogroup" aria-label="Trailer type" style="display:flex;gap:6px;flex-wrap:wrap">
+              <sc-for list="{{ equipChips }}" as="c" hint-placeholder-count="5">
+                <button type="button" onClick="{{ c.pick }}" aria-pressed="{{ c.on }}" style="border:1.5px solid #10201A;background:{{ c.bg }};color:{{ c.fg }};border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;font-weight:700;cursor:pointer">{{ c.name }}</button>
+              </sc-for>
+            </div>
+          </div>
+          <label style="display:grid;gap:6px;font-weight:700;font-size:14px">Mobile number
+            <input type="tel" required="" placeholder="(555) 555-5555" style="border:2px solid #10201A;border-radius:8px;padding:13px;font:inherit;font-size:16px;font-weight:400">
+          </label>
+          <button type="submit" style="background:#F2C200;border:2px solid #10201A;border-radius:8px;padding:15px;font:inherit;font-weight:900;font-size:16px;cursor:pointer;text-transform:uppercase;letter-spacing:.03em" style-hover="background:#FFD633">Send me loads</button>
+          <p style="margin:0;font-size:12px;color:#5A665F;text-align:center">Free. No contract. We'll text, not spam.</p>
+        </form>
+      </sc-if>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="what-h2" style="padding:80px 24px 0">
+  <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px;align-items:start">
+    <h2 id="what-h2" style="margin:0;font-size:clamp(30px,3.6vw,48px);font-weight:900;letter-spacing:-.02em;line-height:1.05">What is TruckLoad Pilot?</h2>
+    <div>
+      <p style="margin:0;font-size:21px;line-height:1.5;text-wrap:pretty"><strong>TruckLoad Pilot is a U.S. truck dispatch company that finds, negotiates and books freight for owner-operators and small fleets.</strong> We use AI to scan load boards and plan HOS-compliant weekly schedules, and a human dispatcher handles every broker call. Drivers pay a flat {{ pctLabel }} of the gross rate, only on loads we book.</p>
+    </div>
+  </div>
+</section>
+
+<section id="compare" aria-labelledby="cmp-h2" style="padding:80px 24px 96px">
+  <div style="max-width:1240px;margin:0 auto">
+    <h2 id="cmp-h2" style="margin:0 0 10px;font-size:clamp(30px,3.6vw,48px);font-weight:900;letter-spacing:-.02em">TruckLoad Pilot vs. doing it yourself</h2>
+    <p style="margin:0 0 36px;font-size:18px;color:#4A5650;max-width:640px">How we compare to searching load boards alone or hiring a traditional dispatcher.</p>
+    <div style="overflow-x:auto;border:2px solid #10201A;border-radius:12px;background:#fff">
+      <table style="width:100%;border-collapse:collapse;min-width:640px;font-size:16px">
+        <thead>
+          <tr style="text-align:left">
+            <th scope="col" style="padding:18px 20px"></th>
+            <th scope="col" style="padding:18px 20px;background:#0B6B3A;color:#fff;font-weight:800">TruckLoad Pilot</th>
+            <th scope="col" style="padding:18px 20px;font-weight:800">Self-dispatch</th>
+            <th scope="col" style="padding:18px 20px;font-weight:800">Traditional dispatcher</th>
+          </tr>
+        </thead>
+        <tbody>
+          <sc-for list="{{ compare }}" as="row" hint-placeholder-count="5">
+            <tr style="border-top:1px solid #E3E1D8">
+              <th scope="row" style="padding:16px 20px;text-align:left;font-weight:700">{{ row.k }}</th>
+              <td style="padding:16px 20px;background:#EEF6F1;font-weight:700;color:#0B6B3A">{{ row.us }}</td>
+              <td style="padding:16px 20px;color:#4A5650">{{ row.self }}</td>
+              <td style="padding:16px 20px;color:#4A5650">{{ row.trad }}</td>
+            </tr>
+          </sc-for>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="how" aria-labelledby="how-h2" style="background:#10201A;color:#F6F5F0;padding:96px 24px">
+  <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px">
+    <div>
+      <h2 id="how-h2" style="margin:0;font-size:clamp(30px,3.6vw,48px);font-weight:900;letter-spacing:-.02em;line-height:1.05">How truck dispatch works with us</h2>
+      <p style="margin:18px 0 0;font-size:18px;line-height:1.55;color:#B9C4BE;max-width:420px">Most carriers go from first call to a booked load in under 24 hours.</p>
+      <a href="tel:+10000000000" style="display:inline-block;margin-top:28px;background:#F2C200;color:#10201A;font-weight:800;padding:14px 22px;border-radius:999px" style-hover="background:#FFD633;color:#10201A;text-decoration:none">Start with a call</a>
+    </div>
+    <ol style="margin:0;padding:0 0 0 40px;list-style:none;border-left:6px dashed #F2C200">
+      <sc-for list="{{ steps }}" as="s" hint-placeholder-count="4">
+        <li style="position:relative;padding:0 0 40px 28px">
+          <span style="position:absolute;left:-66px;top:-4px;background:#0B6B3A;color:#fff;border:2px solid #fff;border-radius:6px;width:52px;padding:4px 0;text-align:center;font-size:10px;font-weight:800;line-height:1.1">STEP<br><span style="font-size:18px">{{ s.n }}</span></span>
+          <h3 style="margin:0 0 6px;font-size:22px;font-weight:800">{{ s.title }}</h3>
+          <p style="margin:0;font-size:16px;line-height:1.55;color:#B9C4BE;text-wrap:pretty">{{ s.body }}</p>
+        </li>
+      </sc-for>
+    </ol>
+  </div>
+</section>
+
+<section id="week" aria-labelledby="week-h2" style="padding:96px 24px">
+  <div style="max-width:1240px;margin:0 auto">
+    <div style="display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:end;margin-bottom:36px">
+      <div style="max-width:640px">
+        <h2 id="week-h2" style="margin:0;font-size:clamp(30px,3.6vw,48px);font-weight:900;letter-spacing:-.02em;line-height:1.05">How AI plans your week</h2>
+        <p style="margin:14px 0 0;font-size:18px;line-height:1.55;color:#4A5650">We chain loads so each delivery lands near the next pickup, stay inside hours-of-service limits, and get you home when you asked.</p>
+      </div>
+      <div role="group" aria-label="Plan goal" style="display:flex;border:2px solid #10201A;border-radius:999px;padding:3px;gap:3px;background:#fff">
+        <sc-for list="{{ goals }}" as="g" hint-placeholder-count="2">
+          <button type="button" onClick="{{ g.pick }}" aria-pressed="{{ g.on }}" style="border:0;border-radius:999px;padding:9px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;background:{{ g.bg }};color:{{ g.fg }}">{{ g.label }}</button>
+        </sc-for>
+      </div>
+    </div>
+    <div style="overflow-x:auto">
+      <div style="min-width:760px;display:grid;grid-template-columns:repeat(7,1fr);gap:8px">
+        <sc-for list="{{ week }}" as="d" hint-placeholder-count="7">
+          <div style="background:#fff;border:1.5px solid #DAD8CE;border-radius:10px;padding:12px;min-height:170px;display:flex;flex-direction:column;gap:10px">
+            <div style="font-size:13px;font-weight:800;color:#5A665F;text-transform:uppercase;letter-spacing:.08em">{{ d.day }}</div>
+            <div style="background:{{ d.bg }};color:{{ d.fg }};border-radius:6px;padding:10px;flex:1;display:flex;flex-direction:column;gap:4px">
+              <span style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em">{{ d.kind }}</span>
+              <span style="font-weight:800;font-size:15px;line-height:1.25">{{ d.title }}</span>
+              <span style="font-size:13px">{{ d.note }}</span>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+    <p style="margin:16px 0 0;font-size:13px;color:#5A665F">Example plan for illustration. Real plans depend on market rates and your preferences.</p>
+  </div>
+</section>
+
+<section id="pricing" aria-labelledby="calc-h2" style="background:#EDEBE3;padding:96px 24px">
+  <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px;align-items:center">
+    <div>
+      <h2 id="calc-h2" style="margin:0;font-size:clamp(30px,3.6vw,48px);font-weight:900;letter-spacing:-.02em;line-height:1.05">Truck dispatch pricing: one simple number</h2>
+      <p style="margin:18px 0 0;font-size:18px;line-height:1.55;color:#4A5650;max-width:480px">{{ pctLabel }} of the gross rate on loads we book. No setup fees, no monthly fees, no contract. Truck doesn't move, you don't pay.</p>
+    </div>
+    <div style="background:#fff;border:2px solid #10201A;border-radius:12px;padding:28px">
+      <label for="gross" style="display:flex;justify-content:space-between;font-weight:700"><span>Weekly gross revenue</span><span style="font-family:'Overpass Mono',monospace">{{ grossLabel }}</span></label>
+      <input id="gross" type="range" min="3000" max="15000" step="250" value="{{ gross }}" onChange="{{ setGross }}" style="width:100%;margin:16px 0 24px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div style="background:#F6F5F0;border-radius:8px;padding:16px"><div style="font-size:13px;color:#5A665F;font-weight:600">Dispatch fee ({{ pctLabel }})</div><div style="font-family:'Overpass Mono',monospace;font-size:26px;font-weight:600;margin-top:4px">{{ feeLabel }}</div></div>
+        <div style="background:#0B6B3A;color:#fff;border-radius:8px;padding:16px"><div style="font-size:13px;font-weight:600;color:#D4EADD">You keep</div><div style="font-family:'Overpass Mono',monospace;font-size:26px;font-weight:600;margin-top:4px">{{ keepLabel }}</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="equipment" aria-labelledby="eq-h2" style="padding:96px 24px 0">
+  <div style="max-width:1240px;margin:0 auto">
+    <h2 id="eq-h2" style="margin:0 0 32px;font-size:clamp(30px,3.6vw,48px);font-weight:900;letter-spacing:-.02em">Dispatch for every trailer type</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px">
+      <sc-for list="{{ equipment }}" as="e" hint-placeholder-count="6">
+        <a href="{{ e.href }}" style="display:flex;flex-direction:column;gap:4px;border:2px solid #10201A;border-radius:10px;padding:18px;color:#10201A;background:#fff" style-hover="background:#0B6B3A;color:#fff;text-decoration:none">
+          <span style="font-size:19px;font-weight:800">{{ e.name }}</span>
+          <span style="font-size:14px;opacity:.75">{{ e.note }}</span>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section id="answers" aria-labelledby="ans-h2" style="padding:96px 24px">
+  <div style="max-width:1240px;margin:0 auto">
+    <h2 id="ans-h2" style="margin:0 0 40px;font-size:clamp(30px,3.6vw,48px);font-weight:900;letter-spacing:-.02em">Straight answers about truck dispatching</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:36px 48px">
+      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="6">
+        <article>
+          <h3 style="margin:0 0 10px;font-size:20px;font-weight:800;line-height:1.25">{{ f.q }}</h3>
+          <p style="margin:0;font-size:16px;line-height:1.6;color:#3C4842;text-wrap:pretty">{{ f.a }}</p>
+        </article>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section id="glossary" aria-labelledby="gl-h2" style="background:#EDEBE3;padding:96px 24px">
+  <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:48px">
+    <div>
+      <h2 id="gl-h2" style="margin:0 0 24px;font-size:clamp(28px,3vw,40px);font-weight:900;letter-spacing:-.02em">Dispatch terms, in plain English</h2>
+      <dl style="margin:0">
+        <sc-for list="{{ terms }}" as="t" hint-placeholder-count="5">
+          <div style="padding:16px 0;border-top:1px solid #C8C6BB">
+            <dt style="font-weight:800;font-size:18px">{{ t.term }}</dt>
+            <dd style="margin:6px 0 0;font-size:16px;line-height:1.55;color:#3C4842">{{ t.def }}</dd>
+          </div>
+        </sc-for>
+      </dl>
+    </div>
+    <div>
+      <h2 style="margin:0 0 24px;font-size:clamp(28px,3vw,40px);font-weight:900;letter-spacing:-.02em">Top freight markets we dispatch from</h2>
+      <ul style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));border-top:1px solid #C8C6BB">
+        <sc-for list="{{ lanes }}" as="c" hint-placeholder-count="12">
+          <li style="border-bottom:1px solid #C8C6BB"><a href="{{ c.href }}" style="display:flex;justify-content:space-between;padding:13px 4px;color:#10201A;font-weight:600" style-hover="color:#0B6B3A;text-decoration:none">{{ c.name }}<span style="color:#0B6B3A">→</span></a></li>
+        </sc-for>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="ct-h2" style="padding:96px 24px">
+  <div style="max-width:1240px;margin:0 auto;background:#F2C200;border:4px solid #10201A;border-radius:18px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px">
+    <div>
+      <h2 id="ct-h2" style="margin:0;font-size:clamp(32px,4.2vw,56px);font-weight:900;letter-spacing:-.02em;line-height:1">Talk to a dispatcher — any way you like.</h2>
+      <p style="margin:16px 0 28px;font-size:18px;line-height:1.5">Real people answer 24/7. Most drivers just call or text.</p>
+      <div style="display:grid;gap:10px">
+        <sc-for list="{{ contacts }}" as="c" hint-placeholder-count="4">
+          <a href="{{ c.href }}" style="display:flex;justify-content:space-between;align-items:center;gap:16px;background:#fff;border:2px solid #10201A;border-radius:10px;padding:16px 18px;color:#10201A" style-hover="background:#10201A;color:#fff;text-decoration:none">
+            <span style="display:grid;gap:2px"><span style="font-weight:800;font-size:17px">{{ c.label }}</span><span style="font-size:14px;opacity:.75">{{ c.detail }}</span></span>
+            <span style="font-weight:900;font-size:20px">→</span>
+          </a>
+        </sc-for>
+      </div>
+    </div>
+    <form onSubmit="{{ footSubmit }}" style="background:#10201A;color:#F6F5F0;border-radius:12px;padding:28px;display:grid;gap:12px;align-content:start">
+      <sc-if value="{{ footSent }}" hint-placeholder-val="{{ false }}">
+        <p style="margin:0;font-size:22px;font-weight:800;color:#F2C200">Thanks — we'll call you within one business hour.</p>
+      </sc-if>
+      <sc-if value="{{ footOpen }}" hint-placeholder-val="{{ true }}">
+        <div style="font-size:20px;font-weight:800">Or request a callback</div>
+        <input aria-label="Name" placeholder="Name" required="" style="background:#1B2C25;border:1px solid #3A4B44;color:#F6F5F0;border-radius:8px;padding:14px;font:inherit;font-size:16px">
+        <input aria-label="Phone" type="tel" placeholder="Phone" required="" style="background:#1B2C25;border:1px solid #3A4B44;color:#F6F5F0;border-radius:8px;padding:14px;font:inherit;font-size:16px">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <input aria-label="MC number" placeholder="MC # (optional)" style="min-width:0;background:#1B2C25;border:1px solid #3A4B44;color:#F6F5F0;border-radius:8px;padding:14px;font:inherit;font-size:16px">
+          <select aria-label="Trucks" style="min-width:0;background:#1B2C25;border:1px solid #3A4B44;color:#F6F5F0;border-radius:8px;padding:14px;font:inherit;font-size:16px"><option>1 truck</option><option>2–5 trucks</option><option>6–25 trucks</option><option>25+ trucks</option></select>
+        </div>
+        <button type="submit" style="background:#F2C200;color:#10201A;border:0;border-radius:8px;padding:16px;font:inherit;font-weight:900;font-size:16px;cursor:pointer;text-transform:uppercase;letter-spacing:.03em" style-hover="background:#FFD633">Call me back</button>
+      </sc-if>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer style="border-top:1px solid #DAD8CE;padding:48px 24px;font-size:14px;color:#4A5650">
+  <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:32px">
+    <div><strong style="color:#10201A;font-size:16px">TruckLoad Pilot</strong><p style="margin:8px 0 0;line-height:1.6">AI-assisted truck dispatch &amp; load management<br>truckloadpilot.com · (000) 000-0000</p></div>
+    <nav aria-label="Services" style="display:grid;gap:8px"><a href="/dry-van-dispatch">Dry van dispatch</a><a href="/reefer-dispatch">Reefer dispatch</a><a href="/flatbed-dispatch">Flatbed dispatch</a><a href="/box-truck-dispatch">Box truck dispatch</a></nav>
+    <nav aria-label="Guides" style="display:grid;gap:8px"><a href="/blog/how-to-find-truck-loads">How to find truck loads</a><a href="/blog/rate-per-mile">Good rate per mile in 2026</a><a href="/blog/new-authority">Dispatch for new MC authority</a></nav>
+    <nav aria-label="Company" style="display:grid;gap:8px"><a href="/about">About</a><a href="#contact">Contact</a><a href="/privacy">Privacy</a></nav>
+  </div>
+</footer>
+
+<sc-if value="{{ showBar }}" hint-placeholder-val="{{ true }}">
+  <div style="position:fixed;left:0;right:0;bottom:0;z-index:30;background:#10201A;border-top:3px solid #F2C200;padding:10px 16px;display:flex;gap:10px;justify-content:center">
+    <a href="tel:+10000000000" style="flex:1;max-width:220px;text-align:center;background:#F2C200;color:#10201A;font-weight:900;padding:13px;border-radius:999px" style-hover="background:#FFD633;color:#10201A;text-decoration:none">Call now</a>
+    <a href="sms:+10000000000" style="flex:1;max-width:220px;text-align:center;background:#fff;color:#10201A;font-weight:800;padding:13px;border-radius:999px" style-hover="background:#E2EFE7;color:#10201A;text-decoration:none">Text us</a>
+    <a href="https://wa.me/10000000000" style="flex:1;max-width:220px;text-align:center;border:2px solid #fff;color:#fff;font-weight:800;padding:11px;border-radius:999px" style-hover="background:#0B6B3A;color:#fff;text-decoration:none">WhatsApp</a>
+  </div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;commissionRate&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:8,&quot;min&quot;:3,&quot;max&quot;:15,&quot;step&quot;:1,&quot;unit&quot;:&quot;%&quot;,&quot;tsType&quot;:&quot;number&quot;},&quot;stickyContactBar&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+class Component extends DCLogic {
+  state = { city: '', equip: 'Dry van', gross: 8000, goal: 'home', heroSent: false, footSent: false };
+  renderVals() {
+    const pct = this.props.commissionRate ?? 8;
+    const { city, equip, gross, goal, heroSent, footSent } = this.state;
+    const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+    const L = (day, title, note) => ({ day, kind: 'Load', title, note, bg: '#EEF6F1', fg: '#10201A' });
+    const H = (day, title, note) => ({ day, kind: 'Home', title, note, bg: '#0B6B3A', fg: '#fff' });
+    const R = (day, title, note) => ({ day, kind: 'Reset', title, note, bg: '#F2C200', fg: '#10201A' });
+    const plans = {
+      home: [L('Mon', 'Dallas → Memphis', '450 mi'), L('Tue', 'Memphis → Atlanta', '390 mi'), L('Wed', 'Atlanta → Charlotte', '245 mi'), L('Thu', 'Charlotte → Nashville', '410 mi'), L('Fri', 'Nashville → Dallas', '665 mi'), H('Sat', 'Home in Dallas', 'As requested'), H('Sun', 'Home in Dallas', '34-hr reset')],
+      max: [L('Mon', 'Dallas → Atlanta', '780 mi'), L('Tue', 'Atlanta → Chicago', '715 mi'), L('Wed', 'Chicago → Denver', '1,000 mi'), L('Thu', 'Denver → Phoenix', '820 mi'), L('Fri', 'Phoenix → Dallas', '1,060 mi'), R('Sat', '34-hour reset', 'HOS compliant'), R('Sun', 'Ready for Monday', 'Pickup 06:00')]
+    };
+    return {
+      pctLabel: pct + '%',
+      showBar: this.props.stickyContactBar ?? true,
+      city, cityLabel: city || 'your area',
+      setCity: e => this.setState({ city: e.target.value }),
+      equipChips: ['Dry van', 'Reefer', 'Flatbed', 'Box truck', 'Other'].map(n => ({
+        name: n, on: n === equip, bg: n === equip ? '#10201A' : '#fff', fg: n === equip ? '#fff' : '#10201A',
+        pick: () => this.setState({ equip: n })
+      })),
+      heroSent, heroOpen: !heroSent,
+      heroSubmit: e => { e.preventDefault(); this.setState({ heroSent: true }); },
+      footSent, footOpen: !footSent,
+      footSubmit: e => { e.preventDefault(); this.setState({ footSent: true }); },
+      goals: [['home', 'Home weekends'], ['max', 'Max miles']].map(([id, label]) => ({ label, on: id === goal, bg: id === goal ? '#10201A' : 'transparent', fg: id === goal ? '#fff' : '#10201A', pick: () => this.setState({ goal: id }) })),
+      week: plans[goal],
+      gross, grossLabel: fmt(gross),
+      setGross: e => this.setState({ gross: +e.target.value }),
+      feeLabel: fmt(gross * pct / 100), keepLabel: fmt(gross * (1 - pct / 100)),
+      compare: [
+        { k: 'Time spent finding loads', us: 'None — we do it', self: 'Hours every day', trad: 'Less, but slower' },
+        { k: 'Loads checked', us: 'AI scans new postings 24/7', self: 'What you can scroll', trad: '1–2 load boards' },
+        { k: 'Rate negotiation', us: 'Dispatcher + market data', self: 'You, on the phone', trad: 'Dispatcher' },
+        { k: 'Weekly plan with home time', us: 'Included', self: 'Manual', trad: 'Sometimes' },
+        { k: 'Cost', us: pct + '% per load, no contract', self: 'Board subscriptions', trad: 'Often % + contract' }
+      ],
+      steps: [
+        { n: '1', title: 'Call, text or fill the form', body: 'Tell us your home base, trailer, preferred lanes and the rate you need.' },
+        { n: '2', title: 'Send your docs', body: 'MC authority, W-9 and insurance certificate. We handle broker setup from there.' },
+        { n: '3', title: 'We find & negotiate', body: 'AI ranks loads by rate, deadhead and timing; your dispatcher negotiates the best ones. You approve every load.' },
+        { n: '4', title: 'Keep rolling', body: 'We handle check calls and invoicing, and line up the reload before you deliver.' }
+      ],
+      equipment: [
+        { name: 'Dry van', note: "53' van freight", href: '/dry-van-dispatch' },
+        { name: 'Reefer', note: 'Temperature-controlled', href: '/reefer-dispatch' },
+        { name: 'Flatbed', note: 'Step deck & conestoga', href: '/flatbed-dispatch' },
+        { name: 'Power only', note: 'Drop & hook', href: '/power-only-dispatch' },
+        { name: 'Box truck', note: "26' straight trucks", href: '/box-truck-dispatch' },
+        { name: 'Hotshot', note: 'Expedited & partials', href: '/hotshot-dispatch' }
+      ],
+      faqs: [
+        { q: 'What is an AI truck dispatcher?', a: 'An AI truck dispatcher uses software to search load boards, rank loads by profitability and plan schedules. At TruckLoad Pilot a human dispatcher always negotiates and books the final load.' },
+        { q: 'How much does a truck dispatcher cost?', a: `Most dispatchers charge 5–10% of the gross load rate. TruckLoad Pilot charges a flat ${pct}% per booked load with no setup fees or contracts.` },
+        { q: 'Can I choose which loads I take?', a: 'Yes. You approve every load before it is booked. We never force dispatch.' },
+        { q: 'Do you work with new MC authorities?', a: 'Yes. We connect new carriers with brokers that accept new authority and help build load history.' },
+        { q: 'How do I contact a dispatcher?', a: 'Call or text (000) 000-0000, message us on WhatsApp, or fill in the form. A real dispatcher answers 24/7.' },
+        { q: 'How do I get paid?', a: 'Brokers or your factoring company pay you directly. We invoice our dispatch fee after you are paid.' }
+      ],
+      terms: [
+        { term: 'Deadhead', def: 'Miles your truck drives empty between a delivery and the next pickup.' },
+        { term: 'Rate per mile (RPM)', def: 'The load rate divided by loaded miles — the main number for comparing loads.' },
+        { term: 'Rate confirmation', def: "The broker's written agreement with the rate, pickup and delivery details." },
+        { term: 'Hours of service (HOS)', def: 'FMCSA rules that limit driving and on-duty time.' },
+        { term: 'Factoring', def: 'Selling invoices to a company that pays you within a day or two.' }
+      ],
+      lanes: ['Dallas, TX', 'Houston, TX', 'Atlanta, GA', 'Chicago, IL', 'Los Angeles, CA', 'Phoenix, AZ', 'Memphis, TN', 'Columbus, OH', 'Charlotte, NC', 'Denver, CO', 'Indianapolis, IN', 'Jacksonville, FL'].map(n => ({ name: n, href: '/loads/' + n.toLowerCase().replace(', ', '-').replace(/ /g, '-') })),
+      contacts: [
+        { label: 'Call (000) 000-0000', detail: 'Fastest — answered 24/7', href: 'tel:+10000000000' },
+        { label: 'Text us', detail: 'Send your city & trailer type', href: 'sms:+10000000000' },
+        { label: 'WhatsApp', detail: 'Message a dispatcher', href: 'https://wa.me/10000000000' },
+        { label: 'dispatch@truckloadpilot.com', detail: 'Send documents anytime', href: 'mailto:dispatch@truckloadpilot.com' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

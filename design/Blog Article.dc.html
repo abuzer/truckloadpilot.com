@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>How to Calculate Your Minimum Rate Per Mile (Owner-Operator Guide) | TruckLoad Pilot</title>
+<meta name="description" content="Step-by-step: calculate your cost per mile, then your minimum rate per mile, so you never book a load that loses money. Free worksheet for owner-operators.">
+<link rel="canonical" href="https://truckloadpilot.com/blog/minimum-rate-per-mile">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800;900&amp;family=Overpass+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F5F0;color:#10201A;font-family:'Overpass',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+a{color:#0B6B3A;text-decoration:none}
+a:hover{color:#084D2A;text-decoration:underline}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"How to calculate your minimum rate per mile","author":{"@type":"Person","name":"[Author name]"},"publisher":{"@type":"Organization","name":"TruckLoad Pilot"},"datePublished":"2026-12-10","dateModified":"2026-12-10","mainEntityOfPage":"https://truckloadpilot.com/blog/minimum-rate-per-mile"},{"@type":"HowTo","name":"Calculate your minimum rate per mile","step":[{"@type":"HowToStep","name":"Add up fixed costs"},{"@type":"HowToStep","name":"Add up variable costs"},{"@type":"HowToStep","name":"Divide by miles driven"},{"@type":"HowToStep","name":"Add your profit margin"}]}]}</script>
+</helmet>
+
+<dc-import name="SiteHeader" hint-size="100%,110px"></dc-import>
+
+<main style="padding:24px 24px 96px">
+  <div style="max-width:1240px;margin:0 auto">
+    <nav aria-label="Breadcrumb" style="font-size:14px;color:#5A665F;display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px"><a href="/">Home</a><span>/</span><a href="/blog">Guides</a><span>/</span><span aria-current="page">Minimum rate per mile</span></nav>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:56px;align-items:start">
+
+      <article style="grid-column:span 2;min-width:0;max-width:760px">
+        <div style="display:inline-flex;background:#0B6B3A;color:#fff;font-weight:800;font-size:12px;padding:5px 10px;border-radius:4px;text-transform:uppercase;letter-spacing:.06em">Owner-operator guide</div>
+        <h1 style="margin:18px 0 0;font-size:clamp(36px,4.6vw,58px);line-height:1.02;font-weight:900;letter-spacing:-.02em;text-wrap:balance">How to calculate your minimum rate per mile</h1>
+        <div style="margin-top:18px;display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:#5A665F"><span>By [Author name], dispatcher</span><span>·</span><time datetime="2026-12-10">Updated Dec 10, 2026</time><span>·</span><span>6 min read</span></div>
+
+        <aside aria-label="Key takeaway" style="margin:32px 0;background:#fff;border:2px solid #10201A;border-radius:12px;padding:24px">
+          <div style="font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#0B6B3A">Short answer</div>
+          <p style="margin:10px 0 0;font-size:18px;line-height:1.6">Your <strong>minimum rate per mile</strong> = (fixed costs + variable costs) ÷ total miles, plus your profit margin. Any load below that number loses money once deadhead is included.</p>
+        </aside>
+
+        <h2 id="s1" style="margin:44px 0 12px;font-size:30px;font-weight:900;letter-spacing:-.01em">1. Add up your fixed costs</h2>
+        <p style="margin:0 0 16px;font-size:18px;line-height:1.7;color:#2A3630">Fixed costs are what you pay whether the truck moves or not: truck and trailer payments, insurance, permits, plates, ELD and phone subscriptions. Total them for a month.</p>
+
+        <h2 id="s2" style="margin:44px 0 12px;font-size:30px;font-weight:900;letter-spacing:-.01em">2. Add up your variable costs</h2>
+        <p style="margin:0 0 16px;font-size:18px;line-height:1.7;color:#2A3630">Variable costs rise with every mile: fuel, tires, maintenance, tolls, and your own pay if you count it per mile.</p>
+
+        <h2 id="s3" style="margin:44px 0 12px;font-size:30px;font-weight:900;letter-spacing:-.01em">3. Divide by total miles — including deadhead</h2>
+        <p style="margin:0 0 20px;font-size:18px;line-height:1.7;color:#2A3630">Use all the miles you drove that month, loaded and empty. That gives your true cost per mile.</p>
+        <div style="overflow-x:auto;border:2px solid #10201A;border-radius:12px;background:#fff;margin-bottom:8px">
+          <table style="width:100%;border-collapse:collapse;font-size:16px;min-width:420px">
+            <caption style="text-align:left;padding:14px 18px;font-weight:800;border-bottom:1px solid #E3E1D8">Worked example (sample numbers)</caption>
+            <tbody>
+              <sc-for list="{{ example }}" as="r" hint-placeholder-count="5">
+                <tr style="border-top:1px solid #E3E1D8"><th scope="row" style="text-align:left;padding:12px 18px;font-weight:600">{{ r.k }}</th><td style="padding:12px 18px;text-align:right;font-family:'Overpass Mono',monospace;font-weight:600">{{ r.v }}</td></tr>
+              </sc-for>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin:0;font-size:14px;color:#5A665F">Replace with your own numbers.</p>
+
+        <h2 id="s4" style="margin:44px 0 12px;font-size:30px;font-weight:900;letter-spacing:-.01em">4. Add your profit margin</h2>
+        <p style="margin:0 0 16px;font-size:18px;line-height:1.7;color:#2A3630">Decide what profit each mile must earn and add it on top. That's your floor — the number your dispatcher should never go below when negotiating.</p>
+
+        <div style="margin:48px 0 0;background:#0B6B3A;color:#fff;border-radius:14px;padding:28px;display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+          <p style="margin:0;font-size:20px;font-weight:800;max-width:420px">Know your floor? We'll only send you loads above it.</p>
+          <a href="Contact Page.dc.html" style="background:#F2C200;color:#10201A;font-weight:900;padding:14px 22px;border-radius:999px" style-hover="background:#FFD633;color:#10201A;text-decoration:none">Talk to a dispatcher</a>
+        </div>
+
+        <div style="margin-top:40px;display:flex;gap:16px;align-items:center;border-top:1px solid #DAD8CE;padding-top:24px">
+          <div style="width:56px;height:56px;border-radius:50%;background:#EDEBE3;display:grid;place-items:center;font-weight:800;color:#5A665F">AU</div>
+          <div><div style="font-weight:800">[Author name]</div><div style="font-size:14px;color:#5A665F">[Role · years of dispatch experience]</div></div>
+        </div>
+      </article>
+
+      <aside style="position:sticky;top:24px;display:grid;gap:20px;min-width:0">
+        <nav aria-label="On this page" style="background:#fff;border:1.5px solid #DAD8CE;border-radius:12px;padding:20px">
+          <div style="font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#5A665F;margin-bottom:10px">On this page</div>
+          <ol style="margin:0;padding-left:18px;display:grid;gap:8px;font-size:15px">
+            <li><a href="#s1">Fixed costs</a></li><li><a href="#s2">Variable costs</a></li><li><a href="#s3">Cost per mile</a></li><li><a href="#s4">Profit margin</a></li>
+          </ol>
+        </nav>
+        <div style="background:#10201A;color:#F6F5F0;border-radius:12px;padding:20px;display:grid;gap:10px">
+          <div style="font-weight:800;font-size:18px">Questions? Text a dispatcher.</div>
+          <a href="sms:+10000000000" style="background:#F2C200;color:#10201A;text-align:center;font-weight:900;padding:12px;border-radius:999px" style-hover="background:#FFD633;color:#10201A;text-decoration:none">Text us</a>
+        </div>
+        <div style="display:grid;gap:8px">
+          <div style="font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#5A665F">Related guides</div>
+          <a href="/blog/how-to-find-truck-loads" style="font-weight:700">How to find truck loads</a>
+          <a href="/blog/new-authority" style="font-weight:700">Dispatch for new MC authority</a>
+          <a href="/blog/deadhead" style="font-weight:700">How to cut deadhead miles</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<dc-import name="SiteFooter" hint-size="100%,260px"></dc-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      example: [
+        { k: 'Fixed costs / month', v: '$4,500' },
+        { k: 'Variable costs / month', v: '$9,000' },
+        { k: 'Total miles (incl. deadhead)', v: '10,000' },
+        { k: 'Cost per mile', v: '$1.35' },
+        { k: '+ Profit target', v: '$0.50' },
+        { k: 'Minimum rate per mile', v: '$1.85' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

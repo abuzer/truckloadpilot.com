@@ -1,0 +1,324 @@
+{
+  "pctLabel": "{{commission_rate}}%",
+  "showBar": true,
+  "city": "",
+  "cityLabel": "your area",
+  "equipChips": [
+    {
+      "name": "Dry van",
+      "on": true,
+      "bg": "#10201A",
+      "fg": "#fff"
+    },
+    {
+      "name": "Reefer",
+      "on": false,
+      "bg": "#fff",
+      "fg": "#10201A"
+    },
+    {
+      "name": "Flatbed",
+      "on": false,
+      "bg": "#fff",
+      "fg": "#10201A"
+    },
+    {
+      "name": "Box truck",
+      "on": false,
+      "bg": "#fff",
+      "fg": "#10201A"
+    },
+    {
+      "name": "Other",
+      "on": false,
+      "bg": "#fff",
+      "fg": "#10201A"
+    }
+  ],
+  "heroSent": false,
+  "heroOpen": true,
+  "footSent": false,
+  "footOpen": true,
+  "goals": [
+    {
+      "label": "Home weekends",
+      "on": true,
+      "bg": "#10201A",
+      "fg": "#fff"
+    },
+    {
+      "label": "Max miles",
+      "on": false,
+      "bg": "transparent",
+      "fg": "#10201A"
+    }
+  ],
+  "week": [
+    {
+      "day": "Mon",
+      "kind": "Load",
+      "title": "Dallas → Memphis",
+      "note": "450 mi",
+      "bg": "#EEF6F1",
+      "fg": "#10201A"
+    },
+    {
+      "day": "Tue",
+      "kind": "Load",
+      "title": "Memphis → Atlanta",
+      "note": "390 mi",
+      "bg": "#EEF6F1",
+      "fg": "#10201A"
+    },
+    {
+      "day": "Wed",
+      "kind": "Load",
+      "title": "Atlanta → Charlotte",
+      "note": "245 mi",
+      "bg": "#EEF6F1",
+      "fg": "#10201A"
+    },
+    {
+      "day": "Thu",
+      "kind": "Load",
+      "title": "Charlotte → Nashville",
+      "note": "410 mi",
+      "bg": "#EEF6F1",
+      "fg": "#10201A"
+    },
+    {
+      "day": "Fri",
+      "kind": "Load",
+      "title": "Nashville → Dallas",
+      "note": "665 mi",
+      "bg": "#EEF6F1",
+      "fg": "#10201A"
+    },
+    {
+      "day": "Sat",
+      "kind": "Home",
+      "title": "Home in Dallas",
+      "note": "As requested",
+      "bg": "#0B6B3A",
+      "fg": "#fff"
+    },
+    {
+      "day": "Sun",
+      "kind": "Home",
+      "title": "Home in Dallas",
+      "note": "34-hr reset",
+      "bg": "#0B6B3A",
+      "fg": "#fff"
+    }
+  ],
+  "gross": 8000,
+  "grossLabel": "$8,000",
+  "feeLabel": "$640",
+  "keepLabel": "$7,360",
+  "compare": [
+    {
+      "k": "Time spent finding loads",
+      "us": "None — we do it",
+      "self": "Hours every day",
+      "trad": "Less, but slower"
+    },
+    {
+      "k": "Loads checked",
+      "us": "AI scans new postings 24/7",
+      "self": "What you can scroll",
+      "trad": "1–2 load boards"
+    },
+    {
+      "k": "Rate negotiation",
+      "us": "Dispatcher + market data",
+      "self": "You, on the phone",
+      "trad": "Dispatcher"
+    },
+    {
+      "k": "Weekly plan with home time",
+      "us": "Included",
+      "self": "Manual",
+      "trad": "Sometimes"
+    },
+    {
+      "k": "Cost",
+      "us": "{{commission_rate}}% per load, no contract",
+      "self": "Board subscriptions",
+      "trad": "Often % + contract"
+    }
+  ],
+  "steps": [
+    {
+      "n": "1",
+      "title": "Call, text or fill the form",
+      "body": "Tell us your home base, trailer, preferred lanes and the rate you need."
+    },
+    {
+      "n": "2",
+      "title": "Send your docs",
+      "body": "MC authority, W-9 and insurance certificate. We handle broker setup from there."
+    },
+    {
+      "n": "3",
+      "title": "We find & negotiate",
+      "body": "AI ranks loads by rate, deadhead and timing; your dispatcher negotiates the best ones. You approve every load."
+    },
+    {
+      "n": "4",
+      "title": "Keep rolling",
+      "body": "We handle check calls and invoicing, and line up the reload before you deliver."
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Dry van",
+      "note": "53' van freight",
+      "href": "/dry-van-dispatch"
+    },
+    {
+      "name": "Reefer",
+      "note": "Temperature-controlled",
+      "href": "/reefer-dispatch"
+    },
+    {
+      "name": "Flatbed",
+      "note": "Step deck & conestoga",
+      "href": "/flatbed-dispatch"
+    },
+    {
+      "name": "Power only",
+      "note": "Drop & hook",
+      "href": "/power-only-dispatch"
+    },
+    {
+      "name": "Box truck",
+      "note": "26' straight trucks",
+      "href": "/box-truck-dispatch"
+    },
+    {
+      "name": "Hotshot",
+      "note": "Expedited & partials",
+      "href": "/hotshot-dispatch"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is an AI truck dispatcher?",
+      "a": "An AI truck dispatcher uses software to search load boards, rank loads by profitability and plan schedules. At TruckLoad Pilot a human dispatcher always negotiates and books the final load."
+    },
+    {
+      "q": "How much does a truck dispatcher cost?",
+      "a": "Most dispatchers charge 5–10% of the gross load rate. TruckLoad Pilot charges a flat {{commission_rate}}% per booked load with no setup fees or contracts."
+    },
+    {
+      "q": "Can I choose which loads I take?",
+      "a": "Yes. You approve every load before it is booked. We never force dispatch."
+    },
+    {
+      "q": "Do you work with new MC authorities?",
+      "a": "Yes. We connect new carriers with brokers that accept new authority and help build load history."
+    },
+    {
+      "q": "How do I contact a dispatcher?",
+      "a": "Call or text {{phone}}, message us on WhatsApp, or fill in the form. A real dispatcher answers 24/7."
+    },
+    {
+      "q": "How do I get paid?",
+      "a": "Brokers or your factoring company pay you directly. We invoice our dispatch fee after you are paid."
+    }
+  ],
+  "terms": [
+    {
+      "term": "Deadhead",
+      "def": "Miles your truck drives empty between a delivery and the next pickup."
+    },
+    {
+      "term": "Rate per mile (RPM)",
+      "def": "The load rate divided by loaded miles — the main number for comparing loads."
+    },
+    {
+      "term": "Rate confirmation",
+      "def": "The broker's written agreement with the rate, pickup and delivery details."
+    },
+    {
+      "term": "Hours of service (HOS)",
+      "def": "FMCSA rules that limit driving and on-duty time."
+    },
+    {
+      "term": "Factoring",
+      "def": "Selling invoices to a company that pays you within a day or two."
+    }
+  ],
+  "lanes": [
+    {
+      "name": "Dallas, TX",
+      "href": "/loads/dallas-tx"
+    },
+    {
+      "name": "Houston, TX",
+      "href": "/loads/houston-tx"
+    },
+    {
+      "name": "Atlanta, GA",
+      "href": "/loads/atlanta-ga"
+    },
+    {
+      "name": "Chicago, IL",
+      "href": "/loads/chicago-il"
+    },
+    {
+      "name": "Los Angeles, CA",
+      "href": "/loads/los-angeles-ca"
+    },
+    {
+      "name": "Phoenix, AZ",
+      "href": "/loads/phoenix-az"
+    },
+    {
+      "name": "Memphis, TN",
+      "href": "/loads/memphis-tn"
+    },
+    {
+      "name": "Columbus, OH",
+      "href": "/loads/columbus-oh"
+    },
+    {
+      "name": "Charlotte, NC",
+      "href": "/loads/charlotte-nc"
+    },
+    {
+      "name": "Denver, CO",
+      "href": "/loads/denver-co"
+    },
+    {
+      "name": "Indianapolis, IN",
+      "href": "/loads/indianapolis-in"
+    },
+    {
+      "name": "Jacksonville, FL",
+      "href": "/loads/jacksonville-fl"
+    }
+  ],
+  "contacts": [
+    {
+      "label": "Call {{phone}}",
+      "detail": "Fastest — answered 24/7",
+      "href": "tel:{{phone_uri}}"
+    },
+    {
+      "label": "Text us",
+      "detail": "Send your city & trailer type",
+      "href": "sms:{{phone_uri}}"
+    },
+    {
+      "label": "WhatsApp",
+      "detail": "Message a dispatcher",
+      "href": "https://wa.me/{{whatsapp}}"
+    },
+    {
+      "label": "{{email}}",
+      "detail": "Send documents anytime",
+      "href": "mailto:{{email}}"
+    }
+  ]
+}
