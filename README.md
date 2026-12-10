@@ -129,3 +129,5 @@ php artisan config:cache
 If service, market and post content was never seeded, also run `php artisan db:seed --force`. The seeder preserves existing records and configured settings.
 
 The GitHub deployment workflow preserves tracked server edits in a named Git stash before pulling with `--ff-only`. Ignored files such as `.env`, uploads and built assets stay in place. Review saved edits with `git stash list` and `git stash show -p <stash>` on the server; deployment does not reapply them over the release. Concurrent production deploys are serialized.
+
+The workflow also seeds missing Phase 1 content, restarts the SSR renderer with `nohup`, and waits for its health check before declaring success. SSR output is in `storage/logs/inertia-ssr.log`. Configure the Supervisor program above for automatic recovery after a crash or server reboot; `nohup` alone does not provide that recovery.

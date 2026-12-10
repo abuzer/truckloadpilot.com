@@ -62,11 +62,26 @@ jobs:
 
             echo "→ Running migrations..."
             php artisan migrate --force
+            php artisan db:seed --force
             echo "[OK] migrations complete"
 
             echo "→ Optimizing application..."
             php artisan optimize
             echo "[OK] optimize complete"
+
+            echo "→ Restarting Inertia SSR..."
+            php artisan inertia:stop-ssr --graceful
+            nohup php artisan inertia:start-ssr > storage/logs/inertia-ssr.log 2>&1 < /dev/null &
+            ssr_attempt=0
+            until php artisan inertia:check-ssr; do
+              ssr_attempt=$((ssr_attempt + 1))
+              if [ "$ssr_attempt" -ge 15 ]; then
+                echo "SSR did not become healthy; inspect storage/logs/inertia-ssr.log"
+                exit 1
+              fi
+              sleep 2
+            done
+            echo "[OK] SSR renderer is healthy"
 
             echo "→ Restarting queue..."
             php artisan queue:restart
