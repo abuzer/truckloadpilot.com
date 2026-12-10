@@ -49,15 +49,17 @@ jobs:
         run: |
           set -euo pipefail
           paths_file="$(mktemp)"
-          python3 - > "$paths_file" <<'PYTHON'
-          import urllib.request, urllib.parse, xml.etree.ElementTree as ET
-          with urllib.request.urlopen('https://truckloadpilot.com/sitemap.xml', timeout=20) as response:
-              root = ET.fromstring(response.read())
+          sitemap_file="$(mktemp)"
+          trap 'rm -f "$paths_file" "$sitemap_file"' EXIT
+          curl --fail --silent --show-error --max-time 20 --retry 2 --retry-delay 3 \
+            https://truckloadpilot.com/sitemap.xml -o "$sitemap_file"
+          python3 - "$sitemap_file" > "$paths_file" <<'PYTHON'
+          import sys, urllib.parse, xml.etree.ElementTree as ET
+          root = ET.parse(sys.argv[1]).getroot()
           paths = list(dict.fromkeys(urllib.parse.urlsplit(node.text).path or '/' for node in root.findall('{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc')))
           assert paths, 'Sitemap is empty'
           print('\n'.join(paths))
           PYTHON
-          trap 'rm -f "$paths_file"' EXIT
           for verification_delay in 15 30; do
             sleep "$verification_delay"
             while IFS= read -r path; do
