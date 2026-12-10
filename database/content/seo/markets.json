@@ -1,0 +1,348 @@
+[
+  {
+    "slug": "houston-tx",
+    "city": "Houston",
+    "state": "TX",
+    "title": "Truck loads from Houston, TX",
+    "h1": "Truck loads from Houston, TX",
+    "intro": "TruckLoad Pilot is a dispatch service for owner-operators looking for freight out of Houston, with load searches organized around the exact pickup area, trailer and available time. Port-related freight and warehouse freight need different questions before booking.",
+    "highways": [
+      "I-10",
+      "I-45",
+      "I-69"
+    ],
+    "freight_types": [
+      "Breakbulk and project cargo",
+      "Steel and fabricated components",
+      "Container-linked warehouse freight",
+      "Packaged commercial goods"
+    ],
+    "meta_title": "Houston Truck Loads & Dispatch | TruckLoad Pilot",
+    "meta_description": "Plan Houston freight with a real dispatcher. Local pickup considerations, equipment checks and reload planning. You approve every load.",
+    "body": {
+      "planning": [
+        {
+          "title": "Separate terminal moves from warehouse pickups",
+          "body": "Port Houston operates container and breakbulk facilities, including steel and project cargo operations. A pickup at a port terminal is a different assignment from a warehouse load linked to imported freight. Tell us whether you have port access and the equipment required for the actual move."
+        },
+        {
+          "title": "Start with the side of Houston where you are empty",
+          "body": "Share the actual empty location rather than only Houston. We compare the proposed pickup with that location and discuss whether crossing the metro area fits the appointment. The I-10, I-45 and I-69 corridors are useful planning references; the final truck route needs to match the load and current conditions."
+        },
+        {
+          "title": "Ask about access before accepting port freight",
+          "body": "Port Houston publishes terminal access and registration requirements. Before a port-terminal assignment, confirm the relevant credentials, carrier approvals, equipment and cargo release arrangements with the provider. Dispatch does not make a general-purpose truck automatically eligible for a container move."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I collect a port load with a regular dry van?",
+          "a": "A port-terminal container move and a dry van pickup at a nearby warehouse are different jobs. Ask about the actual pickup, trailer or chassis, access and carrier requirements."
+        },
+        {
+          "q": "What information helps you find Houston loads?",
+          "a": "Your exact empty location, trailer specifications, payload, available time and preferred destination. Mention port access or any equipment restrictions at the start."
+        },
+        {
+          "q": "Can you plan a Houston-to-Dallas load?",
+          "a": "We can search that direction and discuss suitable offers when available. It is a planning request, not a promise that freight is currently available."
+        },
+        {
+          "q": "Do you have a Houston dispatch office?",
+          "a": "This is a freight-market planning page for our remote dispatch service. It does not represent a local office or a live Houston load board."
+        }
+      ],
+      "lanes": [
+        {
+          "to": "Dallas, TX",
+          "via": "I-45",
+          "href": "/contact",
+          "note": "Discuss pickup area and delivery timing."
+        },
+        {
+          "to": "San Antonio, TX",
+          "via": "I-10",
+          "href": "/contact",
+          "note": "Compare total miles with your operating plan."
+        },
+        {
+          "to": "Louisiana markets",
+          "via": "I-10",
+          "href": "/contact",
+          "note": "Review the specific destination and reload area."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Port Houston terminal security and access",
+          "url": "https://porthouston.com/infrastructure/safety-security/access/"
+        },
+        {
+          "label": "Port Houston breakbulk and project cargo",
+          "url": "https://porthouston.com/infrastructure/facilities-capabilities/multi-purpose-breakbulk-project-cargo/"
+        }
+      ],
+      "equipment": [],
+      "nearby": []
+    }
+  },
+  {
+    "slug": "atlanta-ga",
+    "city": "Atlanta",
+    "state": "GA",
+    "title": "Truck loads from Atlanta, GA",
+    "h1": "Truck loads from Atlanta, GA",
+    "intro": "TruckLoad Pilot is a dispatch service for owner-operators searching Atlanta freight, with pickup planning based on the metro area’s freight clusters, your equipment and your available hours. The side of the city where you deliver can matter as much as the next destination.",
+    "highways": [
+      "I-20",
+      "I-75",
+      "I-85",
+      "I-285"
+    ],
+    "freight_types": [
+      "Distribution-center freight",
+      "Air-cargo-linked warehouse freight",
+      "Manufactured products",
+      "Packaged consumer goods"
+    ],
+    "meta_title": "Atlanta Truck Loads & Dispatch | TruckLoad Pilot",
+    "meta_description": "Plan Atlanta freight with a real dispatcher. Local pickup considerations, equipment checks and reload planning. You approve every load.",
+    "body": {
+      "planning": [
+        {
+          "title": "Pick a freight area, not just an Atlanta pin",
+          "body": "The Atlanta Regional Commission’s freight planning identifies distinct clusters around the airport, Conley, South Fulton, northwest Atlanta and other areas. Give us the actual delivery or empty location so the next pickup can be evaluated against it."
+        },
+        {
+          "title": "Put the appointment ahead of a tempting headline rate",
+          "body": "I-20, I-75, I-85 and I-285 connect different parts of the metro freight network. An appointment on another side of the region may require a different plan from a nearby reload. We discuss pickup readiness, traffic exposure and your available time before you approve the move."
+        },
+        {
+          "title": "Distinguish airport-related freight from a standard dock load",
+          "body": "An Atlanta warehouse shipment linked to air cargo does not necessarily mean collecting from an airport facility. Ask about the actual facility, access arrangements, loading method and freight dimensions so the assignment matches your truck."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where should I say I am empty around Atlanta?",
+          "a": "Use the city or facility area, such as Conley, South Fulton or the airport area, and your actual available time. A precise location makes deadhead and appointment review more useful."
+        },
+        {
+          "q": "Do you offer live Atlanta load listings?",
+          "a": "No. This page explains freight-market planning. A dispatcher searches current opportunities and confirms the actual shipment details with the broker."
+        },
+        {
+          "q": "Can you help plan a reload after an Atlanta delivery?",
+          "a": "Yes. Share the expected delivery location, unloading window, equipment and remaining availability so reload options can be discussed."
+        },
+        {
+          "q": "Are you an Atlanta-based dispatch office?",
+          "a": "This page describes coverage for a remote dispatch service. It does not claim a physical Atlanta office or a guaranteed local lane."
+        }
+      ],
+      "lanes": [
+        {
+          "to": "Charlotte, NC",
+          "via": "I-85",
+          "href": "/contact",
+          "note": "Ask about pickup location and delivery window."
+        },
+        {
+          "to": "Memphis, TN",
+          "via": "Regional corridor review",
+          "href": "/contact",
+          "note": "Compare the actual route and available hours."
+        },
+        {
+          "to": "Dallas, TX",
+          "via": "I-20",
+          "href": "/contact",
+          "note": "Discuss a longer move and the next reload area."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Atlanta Regional Commission freight transportation",
+          "url": "https://atlantaregional.org/what-we-do/transportation-planning/freight-transportation/"
+        },
+        {
+          "label": "ARC 2024 Regional Freight Mobility Plan",
+          "url": "https://atlantaregional.org/what-we-do/transportation-planning/freight-transportation/2024-atlanta-regional-freight-mobility-plan/"
+        }
+      ],
+      "equipment": [],
+      "nearby": []
+    }
+  },
+  {
+    "slug": "chicago-il",
+    "city": "Chicago",
+    "state": "IL",
+    "title": "Truck loads from Chicago, IL",
+    "h1": "Truck loads from Chicago, IL",
+    "intro": "TruckLoad Pilot is a dispatch service for owner-operators planning freight out of the Chicago region, where rail, highway and airport freight create different pickup requirements. We start with your exact empty location, equipment and timing before searching a reload.",
+    "highways": [
+      "I-80",
+      "I-90",
+      "I-94",
+      "I-55"
+    ],
+    "freight_types": [
+      "Intermodal-linked warehouse freight",
+      "Manufacturing shipments",
+      "Wholesale distribution",
+      "Air-cargo-linked freight"
+    ],
+    "meta_title": "Chicago Truck Loads & Dispatch | TruckLoad Pilot",
+    "meta_description": "Plan Chicago freight with a real dispatcher. Local pickup considerations, equipment checks and reload planning. You approve every load.",
+    "body": {
+      "planning": [
+        {
+          "title": "Identify the actual Chicago-area freight cluster",
+          "body": "CMAP highlights freight planning in Will County, south Cook County and the O’Hare area. A delivery in one part of the region should not be treated as automatically close to every Chicago pickup. Give us the actual empty location and facility details."
+        },
+        {
+          "title": "Rail-related does not always mean a ramp assignment",
+          "body": "Chicago’s freight network includes rail-truck connections as well as surrounding warehouses. A warehouse load can have different equipment and access requirements from a container-ramp move. We check the actual assignment before discussing fit."
+        },
+        {
+          "title": "Review the last miles and appointment together",
+          "body": "The regional highway network connects with local designated truck routes. A major interstate on the lane description does not settle the final approach to a facility. Confirm site access, route constraints and the delivery appointment with the actual shipment details."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a Chicago delivery mean a long move to my next pickup?",
+          "a": "Yes. The region includes distinct freight areas. Share the actual delivery location and expected empty time so we can compare it with the next pickup."
+        },
+        {
+          "q": "Do you dispatch intermodal containers?",
+          "a": "Describe the exact assignment and your equipment and approvals. A container-ramp move needs a separate qualification discussion from ordinary dry van warehouse freight."
+        },
+        {
+          "q": "Do you guarantee Chicago outbound rates?",
+          "a": "No. We search current options and negotiate actual broker offers. The page does not publish a current rate or guarantee a reload."
+        },
+        {
+          "q": "Can you plan around a Chicago-area home date?",
+          "a": "Tell us the date, home location and available hours before the search. We can discuss suitable options subject to actual freight and appointments."
+        }
+      ],
+      "lanes": [
+        {
+          "to": "Indianapolis, IN",
+          "via": "Regional corridor review",
+          "href": "/contact",
+          "note": "Confirm the actual pickup and delivery route."
+        },
+        {
+          "to": "St. Louis, MO",
+          "via": "I-55",
+          "href": "/contact",
+          "note": "Compare appointment timing and total movement."
+        },
+        {
+          "to": "Detroit, MI",
+          "via": "I-94 corridor",
+          "href": "/contact",
+          "note": "Discuss destination-area fit and reload preferences."
+        }
+      ],
+      "sources": [
+        {
+          "label": "CMAP freight and rail planning",
+          "url": "https://cmap.illinois.gov/focus-areas/transportation/freight-and-rail/"
+        },
+        {
+          "label": "CMAP local freight clusters and bottlenecks",
+          "url": "https://cmap.illinois.gov/regional-plan/resources/maps/local-freight-clusters-and-truck-bottlenecks/"
+        }
+      ],
+      "equipment": [],
+      "nearby": []
+    }
+  },
+  {
+    "slug": "los-angeles-ca",
+    "city": "Los Angeles",
+    "state": "CA",
+    "title": "Truck loads from Los Angeles, CA",
+    "h1": "Truck loads from Los Angeles, CA",
+    "intro": "TruckLoad Pilot is a dispatch service for owner-operators searching Los Angeles-area freight, with separate checks for warehouse pickups, port-terminal assignments and equipment fit. Share the actual pickup area and your available time before comparing outbound options.",
+    "highways": [
+      "I-5",
+      "I-10",
+      "I-710"
+    ],
+    "freight_types": [
+      "Port-linked warehouse distribution",
+      "Consumer goods",
+      "Manufactured products",
+      "Time-sensitive commercial freight"
+    ],
+    "meta_title": "Los Angeles Truck Loads & Dispatch | TruckLoad Pilot",
+    "meta_description": "Plan Los Angeles freight with a real dispatcher. Local pickup considerations, equipment checks and reload planning. You approve every load.",
+    "body": {
+      "planning": [
+        {
+          "title": "Port freight and warehouse freight need different checks",
+          "body": "The Port of Los Angeles publishes its own trucking and terminal access information. A warehouse shipment connected with port cargo is different from entering a marine terminal. Tell us whether you are discussing a standard dock pickup or a port-terminal assignment."
+        },
+        {
+          "title": "Plan the pickup area before the outbound destination",
+          "body": "Los Angeles-area freight can involve the harbor area, urban distribution facilities or warehouses farther inland. An attractive destination does not remove the need to evaluate the movement to pickup. We discuss the actual facility area and appointment with you."
+        },
+        {
+          "title": "Check eligibility and handling for the specific move",
+          "body": "For terminal work, consult the port’s current trucking program and the shipment provider’s requirements. For warehouse work, confirm dimensions, payload, loading method and appointments. Dispatch does not establish port access or regulatory eligibility for the carrier."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does Los Angeles freight always require port access?",
+          "a": "No. A shipment may collect at a warehouse rather than a marine terminal. The actual facility and assignment determine which questions need to be answered."
+        },
+        {
+          "q": "Can you find loads toward Phoenix or Texas?",
+          "a": "We can search those directions and discuss suitable broker offers when available. These are planning preferences, not live postings or guaranteed lanes."
+        },
+        {
+          "q": "What should I send before a Los Angeles load search?",
+          "a": "Your exact empty location, trailer dimensions, payload, available hours and any access or operating restrictions. Include the preferred operating region and home date."
+        },
+        {
+          "q": "Does this page represent a Los Angeles dispatch office?",
+          "a": "No. It describes freight-market coverage for our remote dispatch service and provides planning information, not a physical local office or an available-load feed."
+        }
+      ],
+      "lanes": [
+        {
+          "to": "Phoenix, AZ",
+          "via": "I-10",
+          "href": "/contact",
+          "note": "Confirm exact pickup area and delivery requirements."
+        },
+        {
+          "to": "Northern California",
+          "via": "I-5 corridor",
+          "href": "/contact",
+          "note": "Discuss the destination and the complete trip timing."
+        },
+        {
+          "to": "Texas markets",
+          "via": "I-10 corridor",
+          "href": "/contact",
+          "note": "Review the long-haul plan and reload preferences."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Port of Los Angeles Clean Truck Program",
+          "url": "https://portoflosangeles.org/environment/air-quality/clean-truck-program"
+        }
+      ],
+      "equipment": [],
+      "nearby": []
+    }
+  }
+]

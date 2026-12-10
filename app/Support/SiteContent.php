@@ -2,10 +2,6 @@
 
 namespace App\Support;
 
-use App\Models\Lane;
-use App\Models\Market;
-use App\Models\Post;
-use App\Models\Service;
 use App\Models\Setting;
 
 class SiteContent
@@ -56,23 +52,7 @@ class SiteContent
 
     public static function publishedLink(string $href): string
     {
-        $paths = request()->attributes->get('published_paths');
-        if ($paths === null) {
-            $paths = ['/', '/contact'];
-            foreach (Service::pluck('slug') as $slug) {
-                $paths[] = '/'.$slug.'-dispatch';
-            }
-            foreach (Market::pluck('slug') as $slug) {
-                $paths[] = '/loads/'.$slug;
-            }
-            foreach (Lane::pluck('slug') as $slug) {
-                $paths[] = '/lanes/'.$slug;
-            }
-            foreach (Post::where('published_at', '<=', now())->pluck('slug') as $slug) {
-                $paths[] = '/blog/'.$slug;
-            }
-            request()->attributes->set('published_paths', $paths);
-        }
+        $paths = array_column(SitePages::all(), 'path');
 
         return in_array(parse_url($href, PHP_URL_PATH), $paths, true) ? $href : '/contact?interest='.rawurlencode($href);
     }

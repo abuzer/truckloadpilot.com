@@ -1,0 +1,283 @@
+[
+  {
+    "slug": "pricing",
+    "title": "Truck Dispatch Pricing",
+    "h1": "Truck dispatch pricing: one flat commission",
+    "answer_sentence": "TruckLoad Pilot is a truck dispatch service charging {{commission_rate}}% of the gross rate on loads we book, with no setup fee, monthly fee or long-term contract.",
+    "meta_title": "Truck Dispatch Pricing | TruckLoad Pilot",
+    "meta_description": "See our {{commission_rate}}% dispatch commission, example fee calculations, payment process and what is included. No setup fee or forced dispatch.",
+    "body": {
+      "badge": "Clear fees · Carrier approval",
+      "blocks": [
+        {
+          "title": "What the commission pays for",
+          "body": "We search freight, call brokers, negotiate the offer, coordinate the agreed load documents and discuss your next move. You approve every booking. The percentage comes from your agreed dispatch arrangement and is applied only to loads we book."
+        },
+        {
+          "title": "Compare the complete fee, not just the percentage",
+          "body": "When comparing dispatchers, ask what the fee is calculated on, whether a weekly charge also applies, which services are included and when an invoice is due. Two percentages are not comparable until the scope and fee basis are clear."
+        },
+        {
+          "title": "Payment stays with your carrier",
+          "body": "The broker or your factoring company pays your carrier directly. We invoice the dispatch fee after you are paid. Before the first booking, ask us to explain how the agreed gross rate and any adjustments will appear on your invoice."
+        },
+        {
+          "title": "You set the operating limits",
+          "body": "Your rate floor, equipment, preferred region and home time guide the search. An example calculation is not a revenue forecast, a guaranteed booking or a statement about current market rates."
+        }
+      ],
+      "checklist": [
+        "Confirm the commission and its calculation basis.",
+        "Review a complete rate confirmation before approving.",
+        "Ask how accessorial charges and invoice adjustments are treated.",
+        "Confirm your preferred contact method and operating area."
+      ],
+      "related": [
+        {
+          "label": "Compare dispatch services",
+          "href": "/dispatch-services"
+        },
+        {
+          "label": "Dry van dispatch",
+          "href": "/dry-van-dispatch"
+        },
+        {
+          "label": "Dallas freight planning",
+          "href": "/loads/dallas-tx"
+        }
+      ],
+      "pricing": true,
+      "sources": []
+    },
+    "faqs": [
+      {
+        "q": "Is there a setup fee?",
+        "a": "No. The published offer has no setup fee or monthly subscription."
+      },
+      {
+        "q": "Do I pay if you do not book a load?",
+        "a": "No dispatch commission is due on a load we do not book."
+      },
+      {
+        "q": "Do I have to accept the loads you find?",
+        "a": "No. You approve every load and there is no forced dispatch."
+      },
+      {
+        "q": "Are the examples below current freight rates?",
+        "a": "No. They are arithmetic examples only. Actual broker offers and available loads vary."
+      }
+    ]
+  },
+  {
+    "slug": "owner-operator-dispatch",
+    "title": "Owner-Operator Dispatch",
+    "h1": "Truck dispatch service for owner-operators",
+    "answer_sentence": "TruckLoad Pilot is a dispatch service for owner-operators who want help finding freight, negotiating with brokers and planning their next move while retaining load approval.",
+    "meta_title": "Owner-Operator Dispatch | TruckLoad Pilot",
+    "meta_description": "Load search, broker negotiation and planning for independent owner-operators. You approve every load. See equipment options and dispatch pricing.",
+    "body": {
+      "badge": "Your truck · Your decisions",
+      "blocks": [
+        {
+          "title": "Start with the way you want to run",
+          "body": "Tell us your current empty location, trailer specifications, available hours, preferred region and home date. Those details make a search useful. We discuss your operating requirements before presenting freight."
+        },
+        {
+          "title": "A dispatcher handles the broker conversations",
+          "body": "AI helps search and organize options. A real dispatcher checks the posting, talks with the broker and brings you the rate, miles, appointments and stated work requirements. You decide whether to book."
+        },
+        {
+          "title": "Look beyond a single loaded-mile rate",
+          "body": "The move to pickup, loading time, delivery appointment and next reload area all affect a trip. We help organize those details so you can compare the complete move against the requirements you set."
+        },
+        {
+          "title": "Keep control of bookings and payment",
+          "body": "You can decline any load. Brokers or your factoring provider pay your carrier directly; our dispatch commission is {{commission_rate}}% on loads we book. No long-term contract and no forced dispatch."
+        }
+      ],
+      "checklist": [
+        "MC and carrier details for broker setup.",
+        "Trailer dimensions, payload and loading equipment.",
+        "Current empty location and availability.",
+        "Rate requirements, preferred region and home time."
+      ],
+      "related": [
+        {
+          "label": "Dispatch pricing",
+          "href": "/pricing"
+        },
+        {
+          "label": "Compare dispatch services",
+          "href": "/dispatch-services"
+        },
+        {
+          "label": "Dry van dispatch",
+          "href": "/dry-van-dispatch"
+        }
+      ],
+      "pricing": false,
+      "sources": []
+    },
+    "faqs": [
+      {
+        "q": "Can I keep choosing my loads?",
+        "a": "Yes. Dispatch presents options and you approve each booking."
+      },
+      {
+        "q": "Can you work around home time?",
+        "a": "Share the date and location before the search. We plan options around that preference, subject to actual available freight and appointments."
+      },
+      {
+        "q": "Do you replace my safety responsibilities?",
+        "a": "No. Your carrier and driver retain responsibility for safe operation, equipment suitability and compliance."
+      },
+      {
+        "q": "How much does owner-operator dispatch cost?",
+        "a": "The published commission is {{commission_rate}}% of the gross rate on loads we book, with no setup or monthly fee."
+      }
+    ]
+  },
+  {
+    "slug": "small-fleet-dispatch",
+    "title": "Small Fleet Dispatch",
+    "h1": "Truck dispatch services for small fleets",
+    "answer_sentence": "TruckLoad Pilot is a dispatch service for small fleets that coordinates load options around each truck’s equipment, location and availability, with carrier approval before booking.",
+    "meta_title": "Small Fleet Dispatch | TruckLoad Pilot",
+    "meta_description": "Dispatch planning for small fleets, with separate truck profiles, clear carrier approvals and coordinated paperwork. See our fees and setup checklist.",
+    "body": {
+      "badge": "Several trucks · One operating plan",
+      "blocks": [
+        {
+          "title": "Each truck needs its own profile",
+          "body": "A fleet search starts with a separate equipment and availability profile for each unit. Trailer dimensions, payload, preferred areas and driver home dates can differ even within a small fleet."
+        },
+        {
+          "title": "Plan assignments around real availability",
+          "body": "We discuss which truck is empty, when a delivery is expected to finish and which loads need review. The goal is a clear sequence of decisions, rather than treating every posting as interchangeable between trucks."
+        },
+        {
+          "title": "Keep approvals and communication clear",
+          "body": "Tell us who can approve a load and who needs the pickup information. A named contact for each truck helps reduce confusion about appointment changes, documents and the next available time."
+        },
+        {
+          "title": "Review bookings truck by truck",
+          "body": "Keep a record of the agreed load, carrier approval and dispatch fee for each unit. The published commission remains {{commission_rate}}% on booked loads; this page does not promise a fleet discount or a dedicated contract."
+        }
+      ],
+      "checklist": [
+        "Identify the person authorized to approve each truck’s loads.",
+        "Supply equipment and payload details for every unit.",
+        "Share driver availability and home dates separately.",
+        "Choose how load documents and updates should be delivered."
+      ],
+      "related": [
+        {
+          "label": "Pricing and fee basis",
+          "href": "/pricing"
+        },
+        {
+          "label": "Equipment dispatch services",
+          "href": "/dispatch-services"
+        },
+        {
+          "label": "Talk to dispatch",
+          "href": "/contact"
+        }
+      ],
+      "pricing": false,
+      "sources": []
+    },
+    "faqs": [
+      {
+        "q": "Do all trucks need the same trailer type?",
+        "a": "No. Tell us the actual equipment on each unit so options can be evaluated individually."
+      },
+      {
+        "q": "Can a fleet manager approve bookings?",
+        "a": "Yes. Specify your authorized contact and how approvals should be recorded before dispatch begins."
+      },
+      {
+        "q": "Do you guarantee dedicated lanes?",
+        "a": "No. Available freight and broker requirements vary. We can discuss preferences without promising a dedicated contract."
+      },
+      {
+        "q": "Is there a separate fleet price?",
+        "a": "The published rate is {{commission_rate}}% per booked load. Any different arrangement must be discussed and confirmed explicitly."
+      }
+    ]
+  },
+  {
+    "slug": "new-authority-dispatch",
+    "title": "New Authority Dispatch",
+    "h1": "Dispatch service for new MC authorities",
+    "answer_sentence": "TruckLoad Pilot is a dispatch service that helps new motor carriers review broker requirements, prepare carrier information and look for suitable freight without guaranteeing broker acceptance.",
+    "meta_title": "New Authority Dispatch | TruckLoad Pilot",
+    "meta_description": "Dispatch support for new MC authorities. Prepare carrier documents, understand broker acceptance and discuss suitable freight without booking guarantees.",
+    "body": {
+      "badge": "New carrier · Clear setup steps",
+      "blocks": [
+        {
+          "title": "Active authority and broker acceptance are different",
+          "body": "A broker may apply its own carrier-age, insurance, equipment and operating-history requirements. We check requirements for the actual opportunity rather than promising that a new MC number will be accepted everywhere."
+        },
+        {
+          "title": "Prepare a consistent carrier packet",
+          "body": "Have your carrier and contact details, W-9 and insurance documentation ready. Keep the information consistent across the documents. We help coordinate broker setup, while the broker makes its own acceptance decision."
+        },
+        {
+          "title": "Start with equipment and a realistic operating plan",
+          "body": "Share the truck’s actual dimensions and payload, your empty location, available hours and the region you want to run. A smaller pool of eligible freight makes it especially important to evaluate deadhead and complete trip timing."
+        },
+        {
+          "title": "Dispatch does not replace new-entrant obligations",
+          "body": "FMCSA monitors new entrants through its safety assurance program. Finding a load does not replace carrier safety, registration, insurance or audit obligations. Use the official program information when planning those responsibilities."
+        }
+      ],
+      "checklist": [
+        "Confirm your operating authority and carrier details.",
+        "Prepare W-9 and insurance documents for review.",
+        "Share the truck’s equipment specifications and availability.",
+        "Expect the dispatcher to check each broker’s requirements separately."
+      ],
+      "related": [
+        {
+          "label": "Owner-operator dispatch",
+          "href": "/owner-operator-dispatch"
+        },
+        {
+          "label": "Dispatch pricing",
+          "href": "/pricing"
+        },
+        {
+          "label": "Prepare a callback",
+          "href": "/contact"
+        }
+      ],
+      "pricing": false,
+      "sources": [
+        {
+          "label": "FMCSA New Entrant Safety Assurance Program",
+          "url": "https://www.fmcsa.dot.gov/safety/new-entrant-safety-assurance-program"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can you guarantee loads for a brand-new MC?",
+        "a": "No. Broker acceptance and freight availability vary. We can review options and check individual requirements."
+      },
+      {
+        "q": "Do I have to wait a fixed number of days?",
+        "a": "There is no single broker acceptance rule we can apply to every opportunity. Ask about the particular broker and shipment rather than relying on a universal day-count promise."
+      },
+      {
+        "q": "Will dispatch handle my safety audit?",
+        "a": "No. Dispatch and the carrier’s new-entrant safety obligations are separate. Refer to FMCSA’s official program guidance for the applicable process."
+      },
+      {
+        "q": "What should I send first?",
+        "a": "Send your carrier contact details, equipment profile, empty location and availability. A dispatcher can explain the documents needed for the particular setup."
+      }
+    ]
+  }
+]

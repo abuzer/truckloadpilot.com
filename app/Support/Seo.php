@@ -13,13 +13,22 @@ class Seo
         $url = $base.$path;
         $business = Schema::professionalService()->name('TruckLoad Pilot')->identifier($base.'/#biz')->url($base.'/')->telephone($settings['phone_uri'])->email($settings['email'])->openingHours($settings['opening_hours'])->areaServed('US')->description('AI-assisted truck dispatch and load management for U.S. owner-operators and small fleets.')->toArray();
         $graph = [$business];
-        if ($path != '/') {
-            $graph[] = Schema::breadcrumbList()->itemListElement([Schema::listItem()->position(1)->name('Home')->item($base.'/'), Schema::listItem()->position(2)->name($record?->title ?? 'Contact')->item($url)])->toArray();
+        if ($path !== '/') {
+            $crumbs = [Schema::listItem()->position(1)->name('Home')->item($base.'/')];
+            $parent = match ($type) {
+                'service' => ['Dispatch services', '/dispatch-services'],'market' => ['Freight markets', '/loads'],'post' => ['Guides', '/blog'],default => null
+            };
+            if ($parent) {
+                $crumbs[] = Schema::listItem()->position(2)->name($parent[0])->item($base.$parent[1]);
+            }
+            $crumbs[] = Schema::listItem()->position(count($crumbs) + 1)->name($record?->title ?? 'Contact')->item($url);
+            $graph[] = Schema::breadcrumbList()->itemListElement($crumbs)->toArray();
+            $graph[] = Schema::webPage()->name($title)->description($description)->url($url)->toArray();
         }
         if ($faqs) {
             $graph[] = Schema::fAQPage()->mainEntity(array_map(fn ($f) => Schema::question()->name($f['q'])->acceptedAnswer(Schema::answer()->text($f['a'])), $faqs))->toArray();
         }
-        if (in_array($type, ['service', 'market', 'lane'])) {
+        if (in_array($type, ['service', 'market', 'lane', 'landing'])) {
             $graph[] = Schema::service()->name($record->title ?? $title)->serviceType('Truck dispatch service')->provider(Schema::professionalService()->name('TruckLoad Pilot')->url($base.'/'))->areaServed($type === 'market' ? $record->city.', '.$record->state : 'US')->url($url)->toArray();
         }
         if ($type === 'post') {

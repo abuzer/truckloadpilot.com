@@ -1,0 +1,477 @@
+[
+  {
+    "slug": "dry-van",
+    "equipment": "Dry van",
+    "title": "Dry van Dispatch Service",
+    "h1": "Dry van dispatch service for owner-operators",
+    "answer_sentence": "Dry van dispatch is a service that finds enclosed-trailer freight, negotiates with brokers and coordinates pickup and delivery appointments for your truck.",
+    "meta_title": "Dry van Dispatch Service | TruckLoad Pilot",
+    "meta_description": "Dry van load search, broker negotiation and dispatch planning for owner-operators. {{commission_rate}}% per booked load. No contract or forced dispatch.",
+    "body": {
+      "badge": "Enclosed freight · Regional & OTR",
+      "hero_note": "We check trailer requirements, loaded miles and the next reload before you approve a load.",
+      "included": [
+        {
+          "title": "Trailer fit before the rate call",
+          "body": "We ask for trailer length, door type, interior dimensions, payload and condition. A van posting can still require a specific door opening or loading method."
+        },
+        {
+          "title": "Appointment checks",
+          "body": "Pickup and delivery windows are checked against your empty time and available hours. We ask about live loading, drop-and-hook and any delivery restrictions."
+        },
+        {
+          "title": "Total-mile decisions",
+          "body": "We compare the move from your empty location to pickup and delivery, then discuss the next reload area. A strong loaded-mile number can hide a long empty move."
+        },
+        {
+          "title": "Broker and carrier setup",
+          "body": "We coordinate carrier packets and load paperwork using the carrier details you supply. Broker approval still depends on that broker’s requirements."
+        },
+        {
+          "title": "Rate and accessorial questions",
+          "body": "Your dispatcher asks about the all-in rate, stop-offs and any detention or unloading terms before you decide. The rate confirmation needs to reflect the agreement."
+        },
+        {
+          "title": "Reload and home-time planning",
+          "body": "We look beyond the first delivery and use your preferred region and home date when discussing follow-on freight. You can decline options that do not fit."
+        }
+      ],
+      "freight": [
+        {
+          "name": "Palletized consumer goods",
+          "temp": "Dock and door fit"
+        },
+        {
+          "name": "Packaged food",
+          "temp": "Dry-freight requirements"
+        },
+        {
+          "name": "Paper and packaging",
+          "temp": "Trailer condition"
+        },
+        {
+          "name": "Manufactured products",
+          "temp": "Weight and loading method"
+        }
+      ],
+      "freight_intro": "Examples of freight categories to discuss. Actual opportunities depend on equipment, broker approval and current availability.",
+      "checklist": [
+        {
+          "item": "Trailer length and door opening",
+          "why": "Some dock freight cannot fit every enclosed trailer."
+        },
+        {
+          "item": "Payload and axle limits",
+          "why": "Confirm the actual commodity weight before accepting."
+        },
+        {
+          "item": "Live load or trailer drop",
+          "why": "Drop freight has different trailer availability requirements."
+        },
+        {
+          "item": "Stops and unloading terms",
+          "why": "Extra work must be understood before the rate is approved."
+        }
+      ],
+      "cta_title": "Find your next dry van load with a plan.",
+      "faqs": [
+        {
+          "q": "Do I need a 53-foot trailer?",
+          "a": "Tell us your exact trailer length and dimensions. We evaluate postings against that equipment rather than assuming every dry van load fits."
+        },
+        {
+          "q": "Can you find regional dry van loads?",
+          "a": "Yes. Share your operating region, preferred delivery areas and home date so the search can focus on suitable options."
+        },
+        {
+          "q": "Do you guarantee a rate per mile?",
+          "a": "No. Available freight and broker offers change. We negotiate and show the actual rate, miles and appointments for your approval."
+        },
+        {
+          "q": "Who chooses my dry van loads?",
+          "a": "You do. We do not book until you approve the load, and there is no forced dispatch."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "flatbed",
+    "equipment": "Flatbed",
+    "title": "Flatbed Dispatch Service",
+    "h1": "Flatbed dispatch service for owner-operators",
+    "answer_sentence": "Flatbed dispatch is a service that searches open-deck freight, checks the load dimensions and handling requirements, and negotiates broker offers for your carrier.",
+    "meta_title": "Flatbed Dispatch Service | TruckLoad Pilot",
+    "meta_description": "Flatbed load search, broker negotiation and dispatch planning for owner-operators. {{commission_rate}}% per booked load. No contract or forced dispatch.",
+    "body": {
+      "badge": "Open deck · Securement-aware planning",
+      "hero_note": "We discuss tarps, securement equipment and loading conditions before presenting an option.",
+      "included": [
+        {
+          "title": "Dimensions before booking",
+          "body": "We confirm the stated length, width, height and weight, then compare the shipment with your deck and payload. A generic flatbed label is not enough to establish fit."
+        },
+        {
+          "title": "Tarp requirements",
+          "body": "We ask whether the freight needs tarps, the required coverage and any special handling. Your actual tarp inventory and ability to perform the work matter."
+        },
+        {
+          "title": "Securement information",
+          "body": "We collect the commodity and loading details so you can assess your chains, straps, edge protection and other equipment. The carrier and driver retain securement responsibility."
+        },
+        {
+          "title": "Site and loading checks",
+          "body": "We ask about crane or forklift loading, appointment windows, site access and unloading expectations. These details affect how much time the move consumes."
+        },
+        {
+          "title": "All-in offer review",
+          "body": "We bring the broker’s offer and stated work requirements together for your decision. Tarping and extra stops should be discussed before accepting the rate confirmation."
+        },
+        {
+          "title": "Reload positioning",
+          "body": "We plan around where your open-deck equipment can reload after delivery, while respecting your available hours and preferred operating area."
+        }
+      ],
+      "freight": [
+        {
+          "name": "Steel products",
+          "temp": "Securement and loading"
+        },
+        {
+          "name": "Lumber and building materials",
+          "temp": "Tarp requirements"
+        },
+        {
+          "name": "Machinery",
+          "temp": "Dimensions and weight"
+        },
+        {
+          "name": "Fabricated components",
+          "temp": "Site access and unloading"
+        }
+      ],
+      "freight_intro": "Examples of freight categories to discuss. Actual opportunities depend on equipment, broker approval and current availability.",
+      "checklist": [
+        {
+          "item": "Deck dimensions and payload",
+          "why": "Compare the shipment with the actual trailer, not its category."
+        },
+        {
+          "item": "Tarps, straps and chains",
+          "why": "Identify equipment or handling requirements before approval."
+        },
+        {
+          "item": "Loading and unloading method",
+          "why": "Jobsite and dock moves can require different timing."
+        },
+        {
+          "item": "Oversize or specialized work",
+          "why": "Review permits and carrier capability separately; do not assume a standard load qualifies."
+        }
+      ],
+      "cta_title": "Book open-deck freight that fits your truck.",
+      "faqs": [
+        {
+          "q": "Do you dispatch step deck or conestoga equipment?",
+          "a": "Tell us the exact configuration. We check the load against your deck, dimensions and handling capabilities before presenting options."
+        },
+        {
+          "q": "Who is responsible for load securement?",
+          "a": "The carrier and driver remain responsible for safe and compliant loading and securement. Dispatch helps gather requirements; it does not replace that responsibility."
+        },
+        {
+          "q": "Is tarp work included in every flatbed load?",
+          "a": "No. We ask about each posting’s tarp requirements and discuss the work with you before booking."
+        },
+        {
+          "q": "Can I refuse an unsuitable open-deck load?",
+          "a": "Yes. You approve every load and can decline freight that does not fit your equipment, timing or operating preferences."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "power-only",
+    "equipment": "Power only",
+    "title": "Power only Dispatch Service",
+    "h1": "Power only dispatch service for owner-operators",
+    "answer_sentence": "Power only dispatch is a service that finds opportunities for a carrier’s tractor to move a trailer supplied by another party, subject to that trailer provider’s requirements.",
+    "meta_title": "Power only Dispatch Service | TruckLoad Pilot",
+    "meta_description": "Power only load search, broker negotiation and dispatch planning for owner-operators. {{commission_rate}}% per booked load. No contract or forced dispatch.",
+    "body": {
+      "badge": "Your tractor · Trailer requirements checked",
+      "hero_note": "We check trailer interchange, pickup arrangements and return obligations before you approve a move.",
+      "included": [
+        {
+          "title": "Trailer availability and location",
+          "body": "We confirm where the supplied trailer is collected and whether it is actually available for the scheduled move. We do not supply trailers ourselves."
+        },
+        {
+          "title": "Interchange and insurance questions",
+          "body": "We ask the broker or trailer provider for its interchange, insurance and carrier qualification requirements. You need to confirm that your policy and agreements cover the proposed work."
+        },
+        {
+          "title": "Drop and return obligations",
+          "body": "A delivery is not always the end of the assignment. We ask where the trailer must be dropped or returned and whether additional empty movement is required."
+        },
+        {
+          "title": "Equipment compatibility",
+          "body": "Fifth-wheel setup, connectors and any special tractor requirements are checked against the details you provide. The carrier confirms final physical suitability."
+        },
+        {
+          "title": "Complete move economics",
+          "body": "We discuss pickup deadhead, the loaded move, trailer return miles and the actual offer together. A quoted loaded rate alone does not describe the whole assignment."
+        },
+        {
+          "title": "Next-load coordination",
+          "body": "We look at what happens after the trailer is released. Follow-on work depends on available equipment, approved brokers and your operating preferences."
+        }
+      ],
+      "freight": [
+        {
+          "name": "Loaded trailer moves",
+          "temp": "Provider qualification"
+        },
+        {
+          "name": "Drop-and-hook opportunities",
+          "temp": "Availability confirmed"
+        },
+        {
+          "name": "Trailer repositioning",
+          "temp": "Return obligations"
+        },
+        {
+          "name": "Regional tractor work",
+          "temp": "Schedule and compatibility"
+        }
+      ],
+      "freight_intro": "Examples of freight categories to discuss. Actual opportunities depend on equipment, broker approval and current availability.",
+      "checklist": [
+        {
+          "item": "Tractor specifications",
+          "why": "The power unit must match the trailer and assignment."
+        },
+        {
+          "item": "Trailer provider approval",
+          "why": "Carrier packets alone do not establish interchange eligibility."
+        },
+        {
+          "item": "Insurance and interchange agreement",
+          "why": "Review the provider’s requirements before accepting."
+        },
+        {
+          "item": "Drop location and trailer return",
+          "why": "Count the complete move when evaluating the offer."
+        }
+      ],
+      "cta_title": "Know the whole trailer move before you book.",
+      "faqs": [
+        {
+          "q": "Do you provide a trailer?",
+          "a": "No. A power-only opportunity involves a trailer supplied by the broker, shipper or another provider. Availability and provider approval are checked for each move."
+        },
+        {
+          "q": "Is power only always drop and hook?",
+          "a": "No. Loading, unloading and trailer return arrangements vary. We ask for those details before you approve a load."
+        },
+        {
+          "q": "Can any tractor accept power-only freight?",
+          "a": "No. Tractor compatibility, insurance, provider agreements and broker qualification all need to match the assignment."
+        },
+        {
+          "q": "Do you guarantee access to dedicated power-only contracts?",
+          "a": "No. We search and discuss available opportunities. We do not promise approval for a particular trailer pool, broker or contract."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "box-truck",
+    "equipment": "Box truck",
+    "title": "Box truck Dispatch Service",
+    "h1": "Box truck dispatch service for owner-operators",
+    "answer_sentence": "Box truck dispatch is a service that searches straight-truck freight and checks cargo size, payload, loading equipment and appointments before negotiating a broker offer.",
+    "meta_title": "Box truck Dispatch Service | TruckLoad Pilot",
+    "meta_description": "Box truck load search, broker negotiation and dispatch planning for owner-operators. {{commission_rate}}% per booked load. No contract or forced dispatch.",
+    "body": {
+      "badge": "Straight trucks · Dimensions first",
+      "hero_note": "We start with your actual truck dimensions and usable payload, not a promise of guaranteed daily freight.",
+      "included": [
+        {
+          "title": "Usable space and payload",
+          "body": "We ask for interior length, width, height, door opening and available payload. Two trucks described as 26-foot boxes can have different usable capabilities."
+        },
+        {
+          "title": "Liftgate and loading equipment",
+          "body": "We check whether the shipper expects a liftgate, pallet jack or dock-height truck. Extra service requirements are part of the decision, not an assumption."
+        },
+        {
+          "title": "Stops and delivery conditions",
+          "body": "Retail, business and other delivery locations may have different access and handling needs. We ask about stops, unloading and appointment requirements."
+        },
+        {
+          "title": "Fit-aware freight search",
+          "body": "We evaluate postings against the equipment profile you give us. Freight that is too tall, too heavy or unsuitable for your loading setup is not a useful option."
+        },
+        {
+          "title": "Trip cost discussion",
+          "body": "We look at empty movement, total miles and expected time alongside the broker offer. You set the operating requirements that make a move worth considering."
+        },
+        {
+          "title": "Paperwork coordination",
+          "body": "We help coordinate carrier setup and load documents. The actual freight, appointment details and terms should be clear before you approve the booking."
+        }
+      ],
+      "freight": [
+        {
+          "name": "Palletized commercial freight",
+          "temp": "Door clearance"
+        },
+        {
+          "name": "Packaged manufactured goods",
+          "temp": "Payload verified"
+        },
+        {
+          "name": "Time-sensitive shipments",
+          "temp": "Appointment fit"
+        },
+        {
+          "name": "Multi-stop business deliveries",
+          "temp": "Handling terms confirmed"
+        }
+      ],
+      "freight_intro": "Examples of freight categories to discuss. Actual opportunities depend on equipment, broker approval and current availability.",
+      "checklist": [
+        {
+          "item": "Interior and door dimensions",
+          "why": "A nominal truck length does not establish cargo fit."
+        },
+        {
+          "item": "Payload after equipment and fuel",
+          "why": "Confirm your actual available capacity."
+        },
+        {
+          "item": "Liftgate, pallet jack and dock height",
+          "why": "Required delivery services must match your truck."
+        },
+        {
+          "item": "Authority and broker eligibility",
+          "why": "Broker acceptance is separate from truck size."
+        }
+      ],
+      "cta_title": "Find box truck freight that actually fits.",
+      "faqs": [
+        {
+          "q": "Do you dispatch non-CDL box trucks?",
+          "a": "We can review your equipment profile and proposed operation. Vehicle ratings, cargo, operation type and applicable requirements must be verified; the label non-CDL does not establish eligibility for every load."
+        },
+        {
+          "q": "Do I need a liftgate?",
+          "a": "It depends on the shipment. Tell us what you have so loads requiring a liftgate or other equipment can be evaluated correctly."
+        },
+        {
+          "q": "Can you guarantee a load every day?",
+          "a": "No. Straight-truck freight depends on location, equipment and current demand. We do not guarantee bookings or daily revenue."
+        },
+        {
+          "q": "Can you book freight heavier than my truck’s payload?",
+          "a": "No. Your stated payload and vehicle limitations must be respected. Tell us your usable capacity before the search begins."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "hotshot",
+    "equipment": "Hotshot",
+    "title": "Hotshot Dispatch Service",
+    "h1": "Hotshot dispatch service for owner-operators",
+    "answer_sentence": "Hotshot dispatch is a service that searches freight for a pickup-and-trailer operation, checks deck space and payload, and negotiates suitable broker offers.",
+    "meta_title": "Hotshot Dispatch Service | TruckLoad Pilot",
+    "meta_description": "Hotshot load search, broker negotiation and dispatch planning for owner-operators. {{commission_rate}}% per booked load. No contract or forced dispatch.",
+    "body": {
+      "badge": "Pickup & trailer · Capacity-led search",
+      "hero_note": "We evaluate the full trip, loading needs and delivery windows before you approve an expedited or partial load.",
+      "included": [
+        {
+          "title": "Trailer and combination profile",
+          "body": "We ask for trailer type, usable deck, payload and tow-vehicle details. The available capacity of the whole combination matters more than the hotshot label."
+        },
+        {
+          "title": "Shipment fit checks",
+          "body": "Length, width, height and weight are checked against the profile you provide. Equipment and loading needs must be confirmed before accepting an offer."
+        },
+        {
+          "title": "Time-sensitive appointment review",
+          "body": "An urgent delivery window still has to fit your actual availability and operating limits. We discuss pickup readiness and transit expectations with the broker."
+        },
+        {
+          "title": "Partial-load coordination",
+          "body": "When considering partials, we ask whether co-loading is permitted and whether pickup and delivery sequences fit. We do not assume unrelated shipments can be combined."
+        },
+        {
+          "title": "Rate and deadhead review",
+          "body": "We compare empty miles, the loaded move and expected time with the offer. A partial that looks attractive on loaded miles may not fit the overall trip."
+        },
+        {
+          "title": "Reload and document support",
+          "body": "We coordinate load documents and look ahead to a suitable reload area. You retain approval of every shipment and operating decision."
+        }
+      ],
+      "freight": [
+        {
+          "name": "Industrial parts",
+          "temp": "Dimensions confirmed"
+        },
+        {
+          "name": "Small machinery",
+          "temp": "Loading equipment"
+        },
+        {
+          "name": "Construction components",
+          "temp": "Securement needs"
+        },
+        {
+          "name": "Time-sensitive partials",
+          "temp": "Co-loading permission"
+        }
+      ],
+      "freight_intro": "Examples of freight categories to discuss. Actual opportunities depend on equipment, broker approval and current availability.",
+      "checklist": [
+        {
+          "item": "Tow vehicle and trailer ratings",
+          "why": "Review the actual combination and usable payload."
+        },
+        {
+          "item": "Deck dimensions and securement gear",
+          "why": "Match each shipment with the equipment available."
+        },
+        {
+          "item": "Loading method",
+          "why": "A pickup location may not have the equipment you expect."
+        },
+        {
+          "item": "Partial-load permissions and sequence",
+          "why": "Check appointment compatibility before combining moves."
+        }
+      ],
+      "cta_title": "Keep the next hotshot move within your plan.",
+      "faqs": [
+        {
+          "q": "Do you dispatch partial hotshot loads?",
+          "a": "Yes, when suitable options are available. We verify whether co-loading is allowed and discuss the stop sequence, weight and deck requirements."
+        },
+        {
+          "q": "Do you guarantee expedited work?",
+          "a": "No. We search available opportunities and confirm the actual pickup and delivery requirements. We do not promise a particular volume or revenue."
+        },
+        {
+          "q": "Can you dispatch a new hotshot authority?",
+          "a": "We can review your carrier and equipment details and check individual broker requirements. Acceptance is not guaranteed."
+        },
+        {
+          "q": "Who decides whether a hotshot load is suitable?",
+          "a": "You approve the shipment after reviewing the dimensions, weight, work requirements, rate and appointments. Dispatch does not replace carrier safety decisions."
+        }
+      ]
+    }
+  }
+]
