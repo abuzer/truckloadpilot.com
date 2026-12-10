@@ -127,9 +127,3 @@ php artisan config:cache
 ```
 
 If service, market and post content was never seeded, also run `php artisan db:seed --force`. The seeder preserves existing records and configured settings.
-
-The GitHub deployment workflow preserves tracked server edits in a named Git stash before pulling with `--ff-only`. Ignored files such as `.env`, uploads and built assets stay in place. Review saved edits with `git stash list` and `git stash show -p <stash>` on the server; deployment does not reapply them over the release. Concurrent production deploys are serialized.
-
-The workflow seeds missing Phase 1 content and runs `scripts/deploy-ssr.sh` to install and restart `truckloadpilot-ssr.service`. The service starts on reboot, survives SSH logout and restarts after a crash. The deployment account must have root/passwordless sudo, or a systemd user manager with lingering already enabled. The script fails with instructions if neither is available. For user scope, an administrator can enable lingering with `sudo loginctl enable-linger DEPLOY_USER`.
-
-Inspect SSR with `systemctl status truckloadpilot-ssr.service` and `journalctl -u truckloadpilot-ssr.service` (add `--user` for a user service). The workflow performs a separate HTTPS check of all five public routes after SSH disconnects; it fails if rendered headings or JSON-LD are missing. Use this managed service in place of the example Supervisor program; do not run two managers for the same renderer.

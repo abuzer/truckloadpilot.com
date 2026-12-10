@@ -5,10 +5,6 @@ on:
     branches:
       - main
 
-concurrency:
-  group: production-deploy
-  cancel-in-progress: false
-
 jobs:
 
   deploy:
@@ -37,12 +33,7 @@ jobs:
             echo "[OK] Changed directory"
 
             echo "→ Pulling latest code..."
-            if ! git diff --quiet || ! git diff --cached --quiet; then
-              echo "→ Preserving tracked server edits in a Git stash..."
-              git stash push --message "server-before-deploy-${{ github.run_id }}-${{ github.run_attempt }}"
-              echo "[OK] Server edits preserved; inspect later with git stash list"
-            fi
-            git pull --ff-only origin main
+            git pull origin main
             echo "[OK] git pull complete"
 
             echo "→ Installing PHP dependencies..."
@@ -62,16 +53,11 @@ jobs:
 
             echo "→ Running migrations..."
             php artisan migrate --force
-            php artisan db:seed --force
             echo "[OK] migrations complete"
 
             echo "→ Optimizing application..."
             php artisan optimize
             echo "[OK] optimize complete"
-
-            echo "→ Restarting Inertia SSR..."
-            bash scripts/deploy-ssr.sh
-            echo "[OK] SSR renderer is healthy"
 
             echo "→ Restarting queue..."
             php artisan queue:restart
@@ -80,39 +66,3 @@ jobs:
             echo "========================================"
             echo "Deploy finished successfully"
             echo "========================================"
-
-      - name: Verify public SSR after SSH disconnects
-        shell: bash
-        run: |
-          set -euo pipefail
-          for verification_delay in 20 40; do
-          sleep "$verification_delay"
-          for path in / /reefer-dispatch /loads/dallas-tx /blog/minimum-rate-per-mile /contact; do
-            page_file="$(mktemp)"
-            curl --fail --silent --show-error --retry 3 --retry-delay 5 --retry-all-errors \
-              "https://truckloadpilot.com$path" -o "$page_file"
-            python3 - "$page_file" <<'PYTHON'
-          import json, sys
-          from html.parser import HTMLParser
-          class Page(HTMLParser):
-              def __init__(self):
-                  super().__init__()
-                  self.h1_count = 0
-                  self.in_schema = False
-                  self.schema = ''
-              def handle_starttag(self, tag, attrs):
-                  if tag == 'h1': self.h1_count += 1
-                  if tag == 'script' and dict(attrs).get('type') == 'application/ld+json': self.in_schema = True
-              def handle_endtag(self, tag):
-                  if tag == 'script': self.in_schema = False
-              def handle_data(self, data):
-                  if self.in_schema: self.schema += data
-          page = Page()
-          with open(sys.argv[1]) as content: page.feed(content.read())
-          assert page.h1_count == 1, 'Missing server-rendered H1'
-          assert json.loads(page.schema).get('@graph'), 'Missing JSON-LD graph'
-          PYTHON
-            rm -f "$page_file"
-            echo "SSR verified after SSH logout: $path"
-          done
-          done
