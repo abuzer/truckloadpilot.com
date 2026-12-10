@@ -5,6 +5,10 @@ on:
     branches:
       - main
 
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
 jobs:
 
   deploy:
@@ -33,7 +37,12 @@ jobs:
             echo "[OK] Changed directory"
 
             echo "→ Pulling latest code..."
-            git pull origin main
+            if ! git diff --quiet || ! git diff --cached --quiet; then
+              echo "→ Preserving tracked server edits in a Git stash..."
+              git stash push --message "server-before-deploy-${{ github.run_id }}-${{ github.run_attempt }}"
+              echo "[OK] Server edits preserved; inspect later with git stash list"
+            fi
+            git pull --ff-only origin main
             echo "[OK] git pull complete"
 
             echo "→ Installing PHP dependencies..."

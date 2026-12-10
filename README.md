@@ -127,3 +127,5 @@ php artisan config:cache
 ```
 
 If service, market and post content was never seeded, also run `php artisan db:seed --force`. The seeder preserves existing records and configured settings.
+
+The GitHub deployment workflow preserves tracked server edits in a named Git stash before pulling with `--ff-only`. Ignored files such as `.env`, uploads and built assets stay in place. Review saved edits with `git stash list` and `git stash show -p <stash>` on the server; deployment does not reapply them over the release. Concurrent production deploys are serialized.
