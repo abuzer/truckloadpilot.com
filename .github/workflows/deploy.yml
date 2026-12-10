@@ -1,0 +1,68 @@
+name: Deploy
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+
+  deploy:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Deploy to server
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          port: ${{ secrets.SSH_PORT }}
+          username: ${{ secrets.SSH_USER }}
+          password: ${{ secrets.SSH_PASSWORD }}
+
+          script: |
+            set -e
+
+            echo "========================================"
+            echo "Deploy started"
+            echo "Path: ${{ secrets.DEPLOY_PATH }}"
+            echo "========================================"
+
+            cd ${{ secrets.DEPLOY_PATH }}
+            echo "[OK] Changed directory"
+
+            echo "→ Pulling latest code..."
+            git pull origin main
+            echo "[OK] git pull complete"
+
+            echo "→ Installing PHP dependencies..."
+            composer install \
+              --no-interaction \
+              --prefer-dist \
+              --optimize-autoloader
+            echo "[OK] composer install complete"
+
+            echo "→ Installing npm dependencies..."
+            npm install
+            echo "[OK] npm install complete"
+
+            echo "→ Building frontend assets..."
+            npm run build
+            echo "[OK] npm run build complete"
+
+            echo "→ Running migrations..."
+            php artisan migrate --force
+            echo "[OK] migrations complete"
+
+            echo "→ Optimizing application..."
+            php artisan optimize
+            echo "[OK] optimize complete"
+
+            echo "→ Restarting queue..."
+            php artisan queue:restart
+            echo "[OK] queue restarted"
+
+            echo "========================================"
+            echo "Deploy finished successfully"
+            echo "========================================"
