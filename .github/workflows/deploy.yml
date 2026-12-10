@@ -70,17 +70,7 @@ jobs:
             echo "[OK] optimize complete"
 
             echo "→ Restarting Inertia SSR..."
-            php artisan inertia:stop-ssr --graceful
-            nohup php artisan inertia:start-ssr > storage/logs/inertia-ssr.log 2>&1 < /dev/null &
-            ssr_attempt=0
-            until php artisan inertia:check-ssr; do
-              ssr_attempt=$((ssr_attempt + 1))
-              if [ "$ssr_attempt" -ge 15 ]; then
-                echo "SSR did not become healthy; inspect storage/logs/inertia-ssr.log"
-                exit 1
-              fi
-              sleep 2
-            done
+            bash scripts/deploy-ssr.sh
             echo "[OK] SSR renderer is healthy"
 
             echo "→ Restarting queue..."
@@ -90,3 +80,39 @@ jobs:
             echo "========================================"
             echo "Deploy finished successfully"
             echo "========================================"
+
+      - name: Verify public SSR after SSH disconnects
+        shell: bash
+        run: |
+          set -euo pipefail
+          for verification_delay in 20 40; do
+          sleep "$verification_delay"
+          for path in / /reefer-dispatch /loads/dallas-tx /blog/minimum-rate-per-mile /contact; do
+            page_file="$(mktemp)"
+            curl --fail --silent --show-error --retry 3 --retry-delay 5 --retry-all-errors \
+              "https://truckloadpilot.com$path" -o "$page_file"
+            python3 - "$page_file" <<'PYTHON'
+          import json, sys
+          from html.parser import HTMLParser
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.h1_count = 0
+                  self.in_schema = False
+                  self.schema = ''
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'h1': self.h1_count += 1
+                  if tag == 'script' and dict(attrs).get('type') == 'application/ld+json': self.in_schema = True
+              def handle_endtag(self, tag):
+                  if tag == 'script': self.in_schema = False
+              def handle_data(self, data):
+                  if self.in_schema: self.schema += data
+          page = Page()
+          with open(sys.argv[1]) as content: page.feed(content.read())
+          assert page.h1_count == 1, 'Missing server-rendered H1'
+          assert json.loads(page.schema).get('@graph'), 'Missing JSON-LD graph'
+          PYTHON
+            rm -f "$page_file"
+            echo "SSR verified after SSH logout: $path"
+          done
+          done
