@@ -96,7 +96,7 @@ WeekPlan and FeeCalculator ship as separate chunks and load near the viewport. T
 3. Install with `composer install --no-dev --optimize-autoloader` and `npm ci && npm run build` in the build stage. Deploy both `public/build` and `bootstrap/ssr`.
 4. Run `php artisan migrate --force` and seed initial content only on the first deployment. Set the real phone, WhatsApp and email settings. Set search verification tokens when available.
 5. Run `php artisan optimize`. Make `storage/` and `bootstrap/cache/` writable by the PHP user.
-6. Supervise `php artisan inertia:start-ssr` and `php artisan queue:work --tries=3` with Forge, Supervisor or systemd. Bind SSR to localhost and keep port 13714 private. Restart SSR on every deployment (`php artisan inertia:stop-ssr`; let the process manager restart it), and run `php artisan queue:restart`.
+6. Supervise `php artisan inertia:start-ssr` and `php artisan queue:work --tries=3` with Forge, Supervisor or systemd. Bind SSR to localhost and keep port 13715 private. Restart SSR on every deployment (`php artisan inertia:stop-ssr`; let the process manager restart it), and run `php artisan queue:restart`.
 7. Confirm `php artisan inertia:check-ssr`, run the curl check against the HTTPS host, and verify SMTP delivery before directing traffic to forms. Submit `/sitemap.xml` to search engines.
 
 Example Supervisor SSR program (adjust path/user):
@@ -127,3 +127,14 @@ php artisan config:cache
 ```
 
 If service, market and post content was never seeded, also run `php artisan db:seed --force`. The seeder preserves existing records and configured settings.
+
+## Dedicated SSR port
+
+TruckLoad Pilot defaults to port **13715**, so it can coexist with other Inertia apps using 13714. The Node renderer reads `INERTIA_SSR_PORT`; Laravel reads `INERTIA_SSR_URL` (or constructs it from the port). These must point to the same listener. If customizing the port, set it in both `.env` and the Supervisor program's `environment` field, since cached Laravel configuration does not load `.env` into child processes.
+
+```dotenv
+INERTIA_SSR_PORT=13715
+INERTIA_SSR_URL=http://127.0.0.1:13715
+```
+
+For Supervisor, include `INERTIA_SSR_PORT="13715"` alongside `PATH` in its `environment` setting. Rebuild with `npm run build`, clear/rebuild Laravel configuration, and restart `truckloadpilot-ssr` after changing ports. Check port ownership with `ss -ltnp 'sport = :13715'` before starting it. Do not stop a listener belonging to another application.
