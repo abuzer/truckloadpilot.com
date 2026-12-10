@@ -20,14 +20,14 @@ return <PublicLayout seo={seo}><main style={{"padding":"24px 24px 96px"}}>
           <p style={{"margin":"10px 0 0","fontSize":"18px","lineHeight":"1.6"}}>Your <strong>minimum rate per mile</strong> = (fixed costs + variable costs) ÷ total miles, plus your profit margin. Any load below that number loses money once deadhead is included.</p>
         </aside>
 
-        <h2 id="s1" style={{"margin":"44px 0 12px","fontSize":"30px","fontWeight":"900","letterSpacing":"-.01em"}}>1. Add up your fixed costs</h2>
-        <p style={{"margin":"0 0 16px","fontSize":"18px","lineHeight":"1.7","color":"#2A3630"}}>Fixed costs are what you pay whether the truck moves or not: truck and trailer payments, insurance, permits, plates, ELD and phone subscriptions. Total them for a month.</p>
+        <h2 id="s1" style={{"margin":"44px 0 12px","fontSize":"30px","fontWeight":"900","letterSpacing":"-.01em"}}>{content.sections[0].title}</h2>
+        <p style={{"margin":"0 0 16px","fontSize":"18px","lineHeight":"1.7","color":"#2A3630"}}>{content.sections[0].text}</p>
 
-        <h2 id="s2" style={{"margin":"44px 0 12px","fontSize":"30px","fontWeight":"900","letterSpacing":"-.01em"}}>2. Add up your variable costs</h2>
-        <p style={{"margin":"0 0 16px","fontSize":"18px","lineHeight":"1.7","color":"#2A3630"}}>Variable costs rise with every mile: fuel, tires, maintenance, tolls, and your own pay if you count it per mile.</p>
+        <h2 id="s2" style={{"margin":"44px 0 12px","fontSize":"30px","fontWeight":"900","letterSpacing":"-.01em"}}>{content.sections[1].title}</h2>
+        <p style={{"margin":"0 0 16px","fontSize":"18px","lineHeight":"1.7","color":"#2A3630"}}>{content.sections[1].text}</p>
 
-        <h2 id="s3" style={{"margin":"44px 0 12px","fontSize":"30px","fontWeight":"900","letterSpacing":"-.01em"}}>3. Divide by total miles — including deadhead</h2>
-        <p style={{"margin":"0 0 20px","fontSize":"18px","lineHeight":"1.7","color":"#2A3630"}}>Use all the miles you drove that month, loaded and empty. That gives your true cost per mile.</p>
+        <h2 id="s3" style={{"margin":"44px 0 12px","fontSize":"30px","fontWeight":"900","letterSpacing":"-.01em"}}>{content.sections[2].title}</h2>
+        <p style={{"margin":"0 0 20px","fontSize":"18px","lineHeight":"1.7","color":"#2A3630"}}>{content.sections[2].text}</p>
         <div style={{"overflowX":"auto","border":"2px solid #10201A","borderRadius":"12px","background":"#fff","marginBottom":"8px"}}>
           <ComparisonTable style={{"width":"100%","borderCollapse":"collapse","fontSize":"16px","minWidth":"420px"}}>
             <caption style={{"textAlign":"left","padding":"14px 18px","fontWeight":"800","borderBottom":"1px solid #E3E1D8"}}>Worked example (sample numbers)</caption>
@@ -40,8 +40,8 @@ return <PublicLayout seo={seo}><main style={{"padding":"24px 24px 96px"}}>
         </div>
         <p style={{"margin":"0","fontSize":"14px","color":"#5A665F"}}>Replace with your own numbers.</p>
 
-        <h2 id="s4" style={{"margin":"44px 0 12px","fontSize":"30px","fontWeight":"900","letterSpacing":"-.01em"}}>4. Add your profit margin</h2>
-        <p style={{"margin":"0 0 16px","fontSize":"18px","lineHeight":"1.7","color":"#2A3630"}}>Decide what profit each mile must earn and add it on top. That's your floor — the number your dispatcher should never go below when negotiating.</p>
+        <h2 id="s4" style={{"margin":"44px 0 12px","fontSize":"30px","fontWeight":"900","letterSpacing":"-.01em"}}>{content.sections[3].title}</h2>
+        <p style={{"margin":"0 0 16px","fontSize":"18px","lineHeight":"1.7","color":"#2A3630"}}>{content.sections[3].text}</p>
 
         <div style={{"margin":"48px 0 0","background":"#0B6B3A","color":"#fff","borderRadius":"14px","padding":"28px","display":"flex","gap":"20px","flexWrap":"wrap","alignItems":"center","justifyContent":"space-between"}}>
           <p style={{"margin":"0","fontSize":"20px","fontWeight":"800","maxWidth":"420px"}}>Know your floor? We'll only send you loads above it.</p>

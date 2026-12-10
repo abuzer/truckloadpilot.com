@@ -24,5 +24,27 @@
       "k": "Minimum rate per mile",
       "v": "$1.85"
     }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "1. Add up your fixed costs",
+      "text": "Fixed costs are what you pay whether the truck moves or not: truck and trailer payments, insurance, permits, plates, ELD and phone subscriptions. Total them for a month."
+    },
+    {
+      "id": "s2",
+      "title": "2. Add up your variable costs",
+      "text": "Variable costs rise with every mile: fuel, tires, maintenance, tolls, and your own pay if you count it per mile."
+    },
+    {
+      "id": "s3",
+      "title": "3. Divide by total miles — including deadhead",
+      "text": "Use all the miles you drove that month, loaded and empty. That gives your true cost per mile."
+    },
+    {
+      "id": "s4",
+      "title": "4. Add your profit margin",
+      "text": "Decide what profit each mile must earn and add it on top. That's your floor — the number your dispatcher should never go below when negotiating."
+    }
   ]
 }

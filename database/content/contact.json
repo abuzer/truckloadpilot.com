@@ -1,26 +1,4 @@
 {
-  "sent": false,
-  "notSent": true,
-  "prefs": [
-    {
-      "name": "Call",
-      "on": true,
-      "bg": "#10201A",
-      "fg": "#fff"
-    },
-    {
-      "name": "Text",
-      "on": false,
-      "bg": "#fff",
-      "fg": "#10201A"
-    },
-    {
-      "name": "WhatsApp",
-      "on": false,
-      "bg": "#fff",
-      "fg": "#10201A"
-    }
-  ],
   "contacts": [
     {
       "kind": "Call",

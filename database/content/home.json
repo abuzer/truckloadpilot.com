@@ -1,44 +1,4 @@
 {
-  "pctLabel": "{{commission_rate}}%",
-  "showBar": true,
-  "city": "",
-  "cityLabel": "your area",
-  "equipChips": [
-    {
-      "name": "Dry van",
-      "on": true,
-      "bg": "#10201A",
-      "fg": "#fff"
-    },
-    {
-      "name": "Reefer",
-      "on": false,
-      "bg": "#fff",
-      "fg": "#10201A"
-    },
-    {
-      "name": "Flatbed",
-      "on": false,
-      "bg": "#fff",
-      "fg": "#10201A"
-    },
-    {
-      "name": "Box truck",
-      "on": false,
-      "bg": "#fff",
-      "fg": "#10201A"
-    },
-    {
-      "name": "Other",
-      "on": false,
-      "bg": "#fff",
-      "fg": "#10201A"
-    }
-  ],
-  "heroSent": false,
-  "heroOpen": true,
-  "footSent": false,
-  "footOpen": true,
   "goals": [
     {
       "label": "Home weekends",
@@ -111,10 +71,6 @@
       "fg": "#fff"
     }
   ],
-  "gross": 8000,
-  "grossLabel": "$8,000",
-  "feeLabel": "$640",
-  "keepLabel": "$7,360",
   "compare": [
     {
       "k": "Time spent finding loads",

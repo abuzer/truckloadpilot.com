@@ -13,7 +13,7 @@ return <PublicLayout seo={seo}><main>
       <div>
         <Badge style={{"display":"inline-flex","background":"#F2C200","color":"#10201A","fontWeight":"800","fontSize":"13px","padding":"6px 12px","borderRadius":"4px","textTransform":"uppercase","letterSpacing":".06em"}}>Reefer · Temperature-controlled</Badge>
         <h1 id="h1" style={{"margin":"20px 0 0","fontSize":"clamp(38px,5vw,64px)","lineHeight":"1","fontWeight":"900","letterSpacing":"-.02em","textWrap":"balance"}}>{content.record.h1 || content.record.title}</h1>
-        <p style={{"margin":"20px 0 0","fontSize":"19px","lineHeight":"1.55","color":"#E2EFE7","maxWidth":"540px","textWrap":"pretty"}}>{content.record.answer_sentence} We find high-paying refrigerated loads, confirm temps and appointments, and plan your week. {pctLabel} per booked load.</p>
+        <p style={{"margin":"20px 0 0","fontSize":"19px","lineHeight":"1.55","color":"#E2EFE7","maxWidth":"540px","textWrap":"pretty"}}>{content.record.answer_sentence} We plan your week so you’re never stuck waiting on a cooler. {pctLabel} per booked load.</p>
         <div style={{"marginTop":"28px","display":"flex","gap":"12px","flexWrap":"wrap"}}>
           <Button href={"tel:"+settings.phone_uri} style={{"background":"#F2C200","color":"#10201A","border":"2px solid #10201A","fontWeight":"900","padding":"14px 24px","borderRadius":"999px"}}>Call a reefer dispatcher</Button>
           <Button href={"sms:"+settings.phone_uri} style={{"border":"2px solid #fff","color":"#fff","fontWeight":"800","padding":"12px 22px","borderRadius":"999px"}}>Text us</Button>

@@ -5,7 +5,6 @@
 @viteReactRefresh
 @vite('resources/js/app.tsx')
 @inertiaHead
-<script type="application/ld+json">{!! $page['props']['seo']['jsonLd'] ?? '{}' !!}</script>
 </head>
 <body>@inertia</body>
 </html>
